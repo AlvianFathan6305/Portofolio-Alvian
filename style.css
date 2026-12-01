@@ -773,18 +773,55 @@ a:hover .ext-arrow {
   max-width: 66ch;
 }
 
-.edu-card {
+.edu-timeline {
+  position: relative;
   margin-top: 28px;
-  padding: 26px 28px;
+  padding-left: 26px;
+  border-left: 1px solid var(--border-strong);
+  display: grid;
+  gap: 20px;
+}
+
+.edu-card {
+  position: relative;
+  padding: 24px 28px;
   border-radius: 14px;
   background-color: var(--surface);
   border: 1px solid var(--border);
-  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+  transition: transform 0.25s var(--ease-out), border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.edu-card-compact {
+  padding: 20px 28px;
 }
 
 .edu-card:hover {
+  transform: translateX(4px);
   border-color: var(--accent-border);
   box-shadow: var(--shadow-soft);
+}
+
+.edu-dot {
+  position: absolute;
+  left: -32.5px;
+  top: 30px;
+  width: 12px;
+  height: 12px;
+  border-radius: 50%;
+  background-color: var(--bg);
+  border: 2.5px solid var(--border-strong);
+  transition: transform 0.25s ease, border-color 0.25s ease, background-color 0.25s ease;
+}
+
+.edu-dot.active-edu {
+  border-color: var(--accent);
+  background-color: var(--accent);
+  box-shadow: 0 0 0 4px var(--accent-soft);
+}
+
+.edu-card:hover .edu-dot {
+  border-color: var(--accent);
+  transform: scale(1.2);
 }
 
 .edu-header {
@@ -1638,11 +1675,13 @@ a.repo-row:hover {
     padding: 20px;
   }
 
-  .experience-timeline {
+  .experience-timeline,
+  .edu-timeline {
     padding-left: 18px;
   }
 
-  .exp-dot {
+  .exp-dot,
+  .edu-dot {
     left: -24.5px;
   }
 

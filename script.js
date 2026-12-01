@@ -43,6 +43,12 @@
       edu_pt1: "Merancang dan mengimplementasikan aplikasi web dinamis dengan pemisahan logika backend, frontend, dan relasi database.",
       edu_pt2: "Mempraktikkan perancangan topologi jaringan komputer, pengalamatan IP, layanan server dasar, serta analisis gangguan jaringan.",
       edu_pt3: "Menyelesaikan proyek kolaboratif rekayasa perangkat lunak, pengolahan basis data SQL, dan pengenalan kecerdasan buatan.",
+      smk_major: "Jurusan Electrical Avionics",
+      smk_pt1:
+        "Mempelajari sistem kelistrikan dan instrumen elektronik avionik, pembacaan diagram skematik rangkaian, serta prosedur standar pengujian perangkat keras.",
+      smk_pt2:
+        "Membangun ketelitian diagnostik teknis dan cara berpikir sistematis yang menjadi fondasi kuat saat mendalami arsitektur jaringan komputer dan rekayasa perangkat lunak.",
+      smp_desc: "Pendidikan Menengah Pertama · Jakarta Selatan",
       sec_org: "Riwayat Organisasi",
       org_hint:
         "Progresi tanggung jawab dari eksekusi program di BEM hingga fungsi pengawasan & pimpinan kepanitiaan di DPM.",
@@ -154,6 +160,12 @@
       edu_pt1: "Designed and implemented dynamic web applications separating backend logic, frontend presentation, and relational SQL storage.",
       edu_pt2: "Configured computer network topologies, IP addressing schemes, core network services, and systematic fault diagnostics.",
       edu_pt3: "Completed collaborative projects spanning software engineering, database systems, and artificial intelligence fundamentals.",
+      smk_major: "Electrical Avionics Department",
+      smk_pt1:
+        "Studied aircraft electrical systems, avionic electronic instrumentation, circuit schematic analysis, and standardized hardware diagnostic procedures.",
+      smk_pt2:
+        "Developed disciplined technical troubleshooting habits that laid a strong engineering foundation for computer networking and software systems.",
+      smp_desc: "Junior High School · South Jakarta",
       sec_org: "Leadership Track",
       org_hint:
         "Clear progression from program execution in BEM to regulatory supervision and election committee leadership in DPM.",
