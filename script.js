@@ -653,5 +653,23 @@
     }
   });
 
+  // 11. Subtle Cursor-Following Ambient Background Illumination
+  if (window.matchMedia("(pointer: fine)").matches) {
+    let rafPending = false;
+    window.addEventListener(
+      "mousemove",
+      (e) => {
+        if (rafPending) return;
+        rafPending = true;
+        requestAnimationFrame(() => {
+          htmlEl.style.setProperty("--cursor-x", `${e.clientX}px`);
+          htmlEl.style.setProperty("--cursor-y", `${e.clientY}px`);
+          rafPending = false;
+        });
+      },
+      { passive: true }
+    );
+  }
+
   document.getElementById("currentYear").textContent = new Date().getFullYear();
 })();
