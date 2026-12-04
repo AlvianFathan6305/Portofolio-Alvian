@@ -3,101 +3,88 @@
 
   const translations = {
     id: {
-      nav_focus: "Fokus",
-      nav_about: "Pendidikan",
+      nav_home: "Home",
+      nav_about: "About",
       nav_org: "Organisasi",
-      nav_projects: "Studi Kasus",
-      nav_skills: "Keahlian",
-      nav_contact: "Kontak",
-      nav_cv: "CV (PDF)",
-      hero_status: "Terbuka untuk Magang & Posisi Entry-Level · Jakarta",
-      hero_role: "Backend Web Development & Computer Networking",
+      nav_projects: "Portfolio",
+      nav_contact: "Contact",
+      hero_title: "I'm Alvian, a<br />Backend Developer",
       hero_lead:
-        "Mahasiswa tingkat akhir Teknik Informatika di <em>Universitas Mercu Buana</em> (IPK 3.64/4.00) yang berfokus pada perancangan arsitektur backend menggunakan Laravel & Node.js, manajemen basis data SQL, serta infrastruktur jaringan TCP/IP yang andal dan terukur.",
-      btn_explore: "Lihat Studi Kasus Teknis",
-      btn_cv: "Unduh CV",
-      stat_gpa: "IPK Kumulatif Skala 4.00",
-      stat_team: "Panitia Pemilu Raya Dipimpin",
-      stat_prog: "Program Kerja Diaudit & Diawasi",
+        "Mahasiswa Teknik Informatika di Universitas Mercu Buana (IPK 3.64) dengan fokus pengembangan aplikasi web Laravel & Node.js, basis data SQL, serta jaringan komputer.",
+      btn_cv: "DOWNLOAD CV",
+      side_about_kicker: "ABOUT ME",
+      side_about_text:
+        "Mahasiswa S1 Teknik Informatika · Jakarta. Berpengalaman membangun sistem web terstruktur serta aktif di DPM & BEM Fasilkom.",
+      side_about_cta: "LEARN MORE <span>→</span>",
+      side_work_kicker: "MY WORK",
+      side_work_text:
+        "Arsitektur backend Laravel & Node.js, rancangan basis data MySQL, serta simulasi topologi jaringan multi-segmen TCP/IP.",
+      side_work_cta: "BROWSE PORTFOLIO <span>→</span>",
+      side_follow_kicker: "FOLLOW ME",
+      about_kicker: "ABOUT ME",
+      about_headline: "Menggabungkan rekayasa backend, infrastruktur jaringan, dan kepemimpinan tim.",
+      about_desc:
+        "Sebagai mahasiswa Teknik Informatika di Universitas Mercu Buana, saya fokus merancang sistem sisi server yang rapi serta jaringan yang andal—ditempa melalui proyek akademik dan pengalaman organisasi mahasiswa di BEM dan DPM Fasilkom.",
+      stat_gpa: "IPK Kumulatif (4.00)",
+      stat_team: "Panitia Pemilu Dipimpin",
+      stat_prog: "Program Kerja Diaudit",
       stat_event: "Peserta Event Terkelola",
-      sec_focus: "Tiga Pilar Kompetensi",
-      p1_title: "Rekayasa Backend & Database",
-      p1_desc:
-        "Perancangan arsitektur server-side berbasis MVC, pembuatan RESTful API yang terstruktur, serta optimasi skema relasional SQL untuk integritas dan kecepatan akses data.",
-      p2_title: "Infrastruktur & Diagnostik Jaringan",
-      p2_desc:
-        "Desain topologi multi-segmen LAN/WAN, subnetting IPv4, serta konfigurasi layanan inti jaringan termasuk DNS, DHCP, dan routing untuk konektivitas yang stabil.",
-      p3_title: "Tata Kelola & Kepemimpinan Tim",
-      p3_desc:
-        "Pengalaman memimpin tim lintas divisi, mengaudit kepatuhan program kerja organisasi, serta mengelola operasional acara skala besar secara sistematis.",
-      sec_about: "Pendidikan & Latar Belakang",
-      edu_hint: "Fondasi akademik teknik informatika dan rekayasa perangkat keras aviasi.",
-      edu_degree: "S1 Teknik Informatika · IPK 3.64 / 4.00",
-      edu_period: "Sep 2023 – Sep 2027 (Target)",
-      edu_pt1: "Merancang aplikasi web berbasis pola arsitektur MVC dan pengelolaan basis data relasional MySQL.",
-      edu_pt2: "Mengimplementasikan simulasi topologi jaringan multi-segmen serta konfigurasi layanan DNS dan DHCP.",
-      edu_pt3: "Aktif dalam lembaga legislatif (DPM) dan eksekutif (BEM) mahasiswa Fakultas Ilmu Komputer.",
+      edu_kicker: "EDUCATION",
+      edu_degree: "S1 Teknik Informatika",
+      edu_period: "Sep 2023 – Sep 2027",
+      edu_pt1: "Aplikasi web dinamis (Laravel, Node.js, MySQL)",
+      edu_pt2: "Topologi jaringan multi-segmen, DNS & DHCP",
+      edu_pt3: "Aktif di lembaga DPM & BEM Fasilkom",
       smk_major: "Jurusan Electrical Avionics",
-      smk_pt1: "Mempelajari pembacaan skematik kelistrikan aviasi dan standar keselamatan sistem instrumen pesawat.",
-      smk_pt2: "Melakukan diagnostik perangkat keras, kalibrasi rangkaian elektronik, dan troubleshooting sistematis.",
+      smk_pt1: "Skematik kelistrikan aviasi & instrumen pesawat",
+      smk_pt2: "Diagnostik perangkat keras & troubleshooting sistem",
       smp_desc: "Pendidikan Menengah Pertama · Jakarta Selatan",
+      org_kicker: "LEADERSHIP & ORGANIZATIONS",
       sec_org: "Riwayat Organisasi",
-      org_hint: "Kepemimpinan, pengawasan tata kelola, dan eksekusi operasional.",
+      org_hint: "Progresi peran dari eksekusi program di BEM hingga fungsi pengawasan dan ketua pelaksana di DPM.",
       dpm_date: "Sep 2025 – Sep 2026",
       dpm_role: "Staff of Supervision Division & Ketua Pelaksana Pemilu Raya 2026",
-      dpm_impact_label: "Pencapaian Utama",
+      dpm_impact_label: "Pencapaian Utama:",
       dpm_impact_text:
-        "Memimpin 15+ anggota panitia Pemilu Raya Fakultas Ilmu Komputer 2026 serta mengaudit dan mengawasi 10+ program kerja organisasi kemahasiswaan agar berjalan sesuai konstitusi.",
-      dpm_pt1:
-        "Memantau dan mengevaluasi ketercapaian 10+ program kerja organisasi mahasiswa terhadap standar regulasi yang telah ditetapkan.",
-      dpm_pt2:
-        "Melakukan supervisi langsung pada 10+ aktivitas kemahasiswaan dan menyusun rekomendasi perbaikan berbasis evaluasi lapangan.",
-      dpm_pt3:
-        "Bertanggung jawab penuh atas perencanaan alur, pembagian tugas 15+ panitia, serta kelancaran Pemilihan Umum Raya 2026.",
+        "Memimpin 15+ anggota panitia Pemilu Raya 2026 serta mengaudit kepatuhan regulasi pada 10+ program kerja organisasi fakultas.",
+      dpm_pt1: "Memantau dan mengevaluasi ketercapaian 10+ program kerja organisasi mahasiswa.",
+      dpm_pt2: "Supervisi langsung 10+ aktivitas kemahasiswaan & menyusun rekomendasi perbaikan.",
+      dpm_pt3: "Bertanggung jawab penuh atas perencanaan dan eksekusi Pemilihan Umum Raya 2026.",
       bem_role: "Staff of Student Interests and Talents Department",
-      bem_impact_label: "Pencapaian Utama",
+      bem_impact_label: "Pencapaian Utama:",
       bem_impact_text:
-        "Mengkoordinasikan 5+ kegiatan pengembangan minat dan bakat mahasiswa serta mengelola operasional Highschoolfest 2024 yang dihadiri oleh 200+ peserta.",
-      bem_pt1:
-        "Merancang dan mengkoordinasikan 5+ kegiatan kemahasiswaan di bidang penyaluran minat, bakat, dan kreativitas mahasiswa.",
-      bem_pt2:
-        "Menjalin kolaborasi media partner bersama Highschoolfest 2024 dan terjun langsung dalam tim operasional lapangan bagi 200+ peserta.",
-      bem_pt3:
-        "Berkoordinasi aktif dengan 10+ rekan kepanitiaan lintas divisi dan perwakilan himpunan mahasiswa agar agenda berjalan tepat waktu.",
-      sec_projects: "Studi Kasus & Kode",
-      proj_hint: "Implementasi arsitektur backend, jaringan, dan repositori terbuka.",
+        "Mengkoordinasikan 5+ kegiatan minat bakat serta mengelola operasional Highschoolfest 2024 bagi 200+ peserta.",
+      bem_pt1: "Mengkoordinasikan 5+ program pengembangan minat, bakat, dan kreativitas mahasiswa.",
+      bem_pt2: "Kolaborasi media partner & operasional lapangan Highschoolfest 2024 (200+ peserta).",
+      bem_pt3: "Koordinasi lintas divisi bersama 10+ rekan kepanitiaan dan perwakilan himpunan.",
+      proj_kicker: "PORTFOLIO & CASE STUDIES",
+      sec_projects: "Studi Kasus & Repositori",
       filter_all: "Semua",
       btn_case_open: "Arsitektur",
       btn_case_close: "Tutup",
-      case_prob_label: "Permasalahan",
-      case_sol_label: "Pendekatan & Logika Teknis",
-      proj1_title: "Sistem Informasi & Manajemen Data Berbasis Web (MVC)",
+      proj1_title: "Sistem Informasi & Manajemen Data (MVC)",
       proj1_desc:
-        "Pengembangan aplikasi pengelolaan data terpusat dengan autentikasi berlapis, validasi input sisi server, dan relasi tabel MySQL yang terstruktur.",
-      proj1_prob:
-        "Pengelolaan data operasional secara manual rentan terhadap duplikasi entri, inkonsistensi relasi antar tabel, serta lambatnya proses pelacakan riwayat transaksi.",
+        "Aplikasi pengelolaan data terpusat dengan autentikasi berlapis, validasi input sisi server, dan relasi tabel MySQL terstruktur.",
       proj1_sol:
-        "Menerapkan pemisahan logika bisnis pada Controller dan Eloquent ORM di Laravel, validasi request berlapis, serta normalisasi skema MySQL untuk menjaga integritas referensial.",
-      proj2_title: "Perancangan Topologi Multi-Segmen LAN/WAN & Layanan Inti",
+        "Pemisahan logika Controller & Eloquent ORM Laravel, middleware autentikasi, dan normalisasi skema MySQL untuk integritas referensial.",
+      proj2_title: "Topologi Multi-Segmen LAN/WAN",
       proj2_desc:
-        "Simulasi dan konfigurasi subnetting IPv4, routing antar segmen, serta penyediaan layanan DNS dan DHCP otomatis untuk efisiensi alokasi alamat jaringan.",
+        "Simulasi subnetting IPv4, perutean antar segmen, serta otomasi layanan DNS dan DHCP untuk konektivitas stabil.",
       proj2_sol:
-        "Menghitung alokasi blok IPv4 sesuai kapasitas tiap segmen, menghubungkan antar-jaringan melalui perutean LAN/WAN, serta memvalidasi jalur paket end-to-end.",
-      proj3_title: "Layanan API Node.js & Web Portfolio Statis Berperforma Tinggi",
+        "Alokasi blok IPv4 tiap segmen, routing LAN/WAN, DHCP pool terpusat, dan verifikasi jalur paket end-to-end.",
+      proj3_title: "Layanan API Node.js & Web Statis",
       proj3_desc:
-        "Pengembangan endpoint RESTful ringan berbasis Node.js dengan respons JSON terstandarisasi serta antarmuka statis tanpa ketergantungan library berat.",
+        "Endpoint RESTful ringan berbasis Node.js dengan respons JSON terstandarisasi dan portofolio cepat tanpa framework berat.",
       proj3_sol:
-        "Menggunakan HTML/CSS/JS modular murni, menarik metadata repositori dinamis lewat GitHub REST API (async/await), dan terhubung ke CI/CD otomatis Netlify.",
+        "HTML/CSS/JS modular murni, sinkronisasi repositori via GitHub REST API (async/await), dan auto-deploy ke Netlify.",
       gh_heading: "Sinkronisasi Repositori GitHub",
-      sec_skills: "Peta Keahlian",
-      skill_hint: "Klik pada setiap keahlian untuk melihat detail implementasi.",
-      inspector_label: "Inspektor Keahlian",
+      skills_kicker: "SKILLS & STACK",
       skill_cat1: "Backend & Web",
       skill_cat2: "Jaringan Komputer",
       skill_cat3: "Manajerial & Tim",
+      contact_kicker: "GET IN TOUCH",
       sec_contact: "Kontak",
-      contact_heading: "Direktori Kontak",
-      contact_intro: "Terbuka untuk diskusi teknis, kolaborasi proyek, dan peluang magang.",
+      contact_intro: "Terbuka untuk diskusi teknis, kolaborasi proyek web/jaringan, dan peluang magang.",
       btn_copy: "Salin",
       form_title: "Kirim Pesan",
       form_name: "Nama Lengkap",
@@ -107,101 +94,88 @@
       form_submit: "Kirim Pesan"
     },
     en: {
-      nav_focus: "Focus",
-      nav_about: "Education",
+      nav_home: "Home",
+      nav_about: "About",
       nav_org: "Leadership",
-      nav_projects: "Case Studies",
-      nav_skills: "Skills",
+      nav_projects: "Portfolio",
       nav_contact: "Contact",
-      nav_cv: "CV (PDF)",
-      hero_status: "Open to Internships & Entry-Level Roles · Jakarta",
-      hero_role: "Backend Web Development & Computer Networking",
+      hero_title: "I'm Alvian, a<br />Backend Developer",
       hero_lead:
-        "Senior-year Informatics Engineering student at <em>Universitas Mercu Buana</em> (GPA 3.64/4.00) focusing on MVC backend architecture with Laravel & Node.js, relational SQL database design, and reliable TCP/IP network infrastructure.",
-      btn_explore: "View Technical Case Studies",
-      btn_cv: "Download CV",
-      stat_gpa: "Cumulative GPA (4.00 Scale)",
-      stat_team: "Election Committee Members Led",
-      stat_prog: "Org Work Programs Audited",
-      stat_event: "Event Participants Supported",
-      sec_focus: "Core Engineering Pillars",
-      p1_title: "Backend & Database Engineering",
-      p1_desc:
-        "Designing MVC server-side architectures, structured RESTful APIs, and normalized SQL relational schemas for data integrity and fast query execution.",
-      p2_title: "Network Infrastructure & Diagnostics",
-      p2_desc:
-        "Designing multi-segment LAN/WAN topologies, IPv4 subnetting, and core network services including DNS, DHCP, and inter-segment routing.",
-      p3_title: "Governance & Team Leadership",
-      p3_desc:
-        "Leading cross-functional student committees, auditing organizational compliance, and coordinating large-scale faculty event operations.",
-      sec_about: "Education & Background",
-      edu_hint: "Academic foundation across informatics engineering and aviation electronics.",
-      edu_degree: "Bachelor of Informatics Engineering (S1) · GPA 3.64 / 4.00",
-      edu_period: "Sep 2023 – Sep 2027 (Expected)",
-      edu_pt1: "Designed MVC web applications integrated with normalized MySQL relational databases.",
-      edu_pt2: "Implemented multi-segment network topology simulations along with DNS and DHCP service configurations.",
-      edu_pt3: "Actively served in both legislative (DPM) and executive (BEM) student bodies at the Faculty of Computer Science.",
+        "Informatics Engineering undergraduate at Universitas Mercu Buana (GPA 3.64) specializing in Laravel & Node.js web apps, SQL databases, and computer networking.",
+      btn_cv: "DOWNLOAD CV",
+      side_about_kicker: "ABOUT ME",
+      side_about_text:
+        "Informatics Engineering student · Jakarta. Experienced in structured web systems and student governance at DPM & BEM Fasilkom.",
+      side_about_cta: "LEARN MORE <span>→</span>",
+      side_work_kicker: "MY WORK",
+      side_work_text:
+        "Laravel & Node.js backend architecture, relational MySQL databases, and multi-segment TCP/IP network simulations.",
+      side_work_cta: "BROWSE PORTFOLIO <span>→</span>",
+      side_follow_kicker: "FOLLOW ME",
+      about_kicker: "ABOUT ME",
+      about_headline: "Combining backend engineering, network infrastructure, and team leadership.",
+      about_desc:
+        "As an Informatics Engineering student at Universitas Mercu Buana, I focus on clean server-side architecture and reliable networks—honed through academic projects and faculty leadership at BEM & DPM Fasilkom.",
+      stat_gpa: "Cumulative GPA (4.00)",
+      stat_team: "Committee Members Led",
+      stat_prog: "Work Programs Audited",
+      stat_event: "Participants Supported",
+      edu_kicker: "EDUCATION",
+      edu_degree: "B.Sc. in Informatics Engineering",
+      edu_period: "Sep 2023 – Sep 2027",
+      edu_pt1: "Dynamic web apps (Laravel, Node.js, MySQL)",
+      edu_pt2: "Multi-segment LAN/WAN, DNS & DHCP",
+      edu_pt3: "Active in DPM & BEM Fasilkom",
       smk_major: "Electrical Avionics Department",
-      smk_pt1: "Studied aircraft electrical schematics and safety standards across avionic instrument systems.",
-      smk_pt2: "Performed hardware diagnostics, electronic circuit calibration, and systematic fault troubleshooting.",
+      smk_pt1: "Aircraft electrical schematics & avionics instruments",
+      smk_pt2: "Hardware diagnostics & systematic troubleshooting",
       smp_desc: "Junior High School · South Jakarta",
+      org_kicker: "LEADERSHIP & ORGANIZATIONS",
       sec_org: "Leadership Track",
-      org_hint: "Leadership, regulatory supervision, and operational execution.",
+      org_hint: "Progression from program execution in BEM to regulatory supervision and election leadership in DPM.",
       dpm_date: "Sep 2025 – Sep 2026",
       dpm_role: "Staff of Supervision Division & Chairperson of 2026 General Election Committee",
-      dpm_impact_label: "Key Impact",
+      dpm_impact_label: "Key Impact:",
       dpm_impact_text:
-        "Led 15+ committee members for the 2026 Faculty General Election while auditing and supervising 10+ student organization work programs for regulatory compliance.",
-      dpm_pt1:
-        "Monitored and evaluated 10+ student organization work programs against established governance regulations.",
-      dpm_pt2:
-        "Supervised 10+ student activities directly and delivered structured evaluation reports for continuous improvement.",
-      dpm_pt3:
-        "Directed end-to-end planning, role delegation across 15+ staff, and live execution of the 2026 student general election.",
+        "Led 15+ committee members for the 2026 Student General Election while auditing regulatory compliance across 10+ faculty org programs.",
+      dpm_pt1: "Monitored and evaluated 10+ student organization work programs.",
+      dpm_pt2: "Supervised 10+ campus activities and delivered evaluation recommendations.",
+      dpm_pt3: "Directed end-to-end planning and live execution of the 2026 student election.",
       bem_role: "Staff of Student Interests and Talents Department",
-      bem_impact_label: "Key Impact",
+      bem_impact_label: "Key Impact:",
       bem_impact_text:
-        "Coordinated 5+ student talent programs and supported Highschoolfest 2024 field operations serving 200+ attendees.",
-      bem_pt1:
-        "Planned and coordinated 5+ student initiatives focused on developing interests, talents, and creativity.",
-      bem_pt2:
-        "Collaborated with Highschoolfest 2024 as media partner and field operations volunteer supporting 200+ participants.",
-      bem_pt3:
-        "Coordinated across 10+ committee members and student organization representatives to deliver agendas on schedule.",
+        "Coordinated 5+ student talent programs and supported Highschoolfest 2024 operations for 200+ participants.",
+      bem_pt1: "Coordinated 5+ student activities for interests, talents, and creativity.",
+      bem_pt2: "Media partner & field operations volunteer for Highschoolfest 2024 (200+ attendees).",
+      bem_pt3: "Collaborated across 10+ committee members and student org representatives.",
+      proj_kicker: "PORTFOLIO & CASE STUDIES",
       sec_projects: "Case Studies & Code",
-      proj_hint: "Applied backend architectures, network topologies, and open repositories.",
       filter_all: "All",
       btn_case_open: "Architecture",
       btn_case_close: "Close",
-      case_prob_label: "Problem Statement",
-      case_sol_label: "Technical Approach & Logic",
-      proj1_title: "Web-Based Information & Data Management System (MVC)",
+      proj1_title: "Information & Data System (MVC)",
       proj1_desc:
-        "Centralized data management web app featuring layered authentication, server-side validation, and structured MySQL table relationships.",
-      proj1_prob:
-        "Manual operational record-keeping risked duplicate entries, inconsistent table relations, and slow historical tracking.",
+        "Centralized data management web app with layered authentication, server validation, and normalized MySQL schemas.",
       proj1_sol:
-        "Separated business logic across Laravel Controllers and Eloquent ORM, enforced layered request validation, and normalized MySQL schemas for referential integrity.",
-      proj2_title: "Multi-Segment LAN/WAN Topology & Core Network Services",
+        "Laravel Controller & Eloquent ORM separation, auth middleware, and MySQL normalization for referential integrity.",
+      proj2_title: "Multi-Segment LAN/WAN Topology",
       proj2_desc:
-        "IPv4 subnetting simulation, inter-segment routing, and automated DNS & DHCP service provisioning for efficient address allocation.",
+        "IPv4 subnetting simulation, inter-segment routing, and automated DNS & DHCP services for reliable connectivity.",
       proj2_sol:
-        "Calculated IPv4 subnet blocks per segment capacity, configured inter-segment LAN/WAN routing, and verified end-to-end packet paths.",
-      proj3_title: "Asynchronous Node.js API & High-Performance Static Portfolio",
+        "IPv4 subnet allocation per segment, LAN/WAN routing, centralized DHCP pools, and end-to-end packet verification.",
+      proj3_title: "Node.js API & Static Portfolio",
       proj3_desc:
-        "Lightweight Node.js RESTful endpoints with standardized JSON responses paired with a fast, zero-dependency static frontend.",
+        "Lightweight Node.js RESTful endpoints with JSON responses paired with a fast, framework-free portfolio.",
       proj3_sol:
-        "Built modular plain HTML/CSS/JS, fetched live repository metadata via GitHub REST API (async/await), and wired automated Netlify CI/CD.",
-      gh_heading: "Live GitHub Repository Sync",
-      sec_skills: "Skills Matrix",
-      skill_hint: "Click any skill pill to inspect implementation details.",
-      inspector_label: "Skill Inspector",
+        "Modular plain HTML/CSS/JS, live GitHub REST API sync (async/await), and automated Netlify CI/CD.",
+      gh_heading: "GitHub Repository Sync",
+      skills_kicker: "SKILLS & STACK",
       skill_cat1: "Backend & Web",
       skill_cat2: "Computer Networking",
       skill_cat3: "Leadership & Team",
+      contact_kicker: "GET IN TOUCH",
       sec_contact: "Contact",
-      contact_heading: "Contact Directory",
-      contact_intro: "Open to technical discussions, project collaborations, and internship opportunities.",
+      contact_intro: "Open to technical discussions, web/networking project collaborations, and internship opportunities.",
       btn_copy: "Copy",
       form_title: "Send Message",
       form_name: "Full Name",
@@ -288,28 +262,10 @@
   };
 
   const htmlEl = document.documentElement;
-  let currentLang = localStorage.getItem("alvian_lang") || "id";
+  let currentLang = localStorage.getItem("alvian_lang_v2") || "en";
   let activeSkill = "Laravel";
 
-  // 1. Theme Toggle
-  const themeToggle = document.getElementById("themeToggle");
-  const iconSun = document.getElementById("iconSun");
-  const iconMoon = document.getElementById("iconMoon");
-  const savedTheme = localStorage.getItem("alvian_theme") || "dark";
-
-  function applyTheme(theme) {
-    htmlEl.setAttribute("data-theme", theme);
-    iconSun.style.display = theme === "dark" ? "block" : "none";
-    iconMoon.style.display = theme === "dark" ? "none" : "block";
-    localStorage.setItem("alvian_theme", theme);
-  }
-  applyTheme(savedTheme);
-
-  themeToggle.addEventListener("click", () => {
-    applyTheme(htmlEl.getAttribute("data-theme") === "dark" ? "light" : "dark");
-  });
-
-  // 2. Case Study Architecture Drawers
+  // 1. Case Study Architecture Drawers
   function updateCaseButtonsLanguage() {
     const dict = translations[currentLang];
     document.querySelectorAll(".case-toggle").forEach((btn) => {
@@ -368,7 +324,7 @@
     currentLang = lang;
     htmlEl.setAttribute("lang", lang);
     langLabel.textContent = lang.toUpperCase();
-    localStorage.setItem("alvian_lang", lang);
+    localStorage.setItem("alvian_lang_v2", lang);
 
     const dict = translations[lang];
     document.querySelectorAll("[data-i18n]").forEach((el) => {
@@ -387,12 +343,12 @@
     applyLanguage(currentLang === "id" ? "en" : "id");
   });
 
-  // 5. Mobile Menu, Reading Progress & Active Pill Spy
+  // 5. Mobile Menu, Reading Progress & Active Nav Spy
   const menuToggle = document.getElementById("menuToggle");
   const iconMenu = document.getElementById("iconMenu");
   const iconClose = document.getElementById("iconClose");
   const navLinks = document.getElementById("navLinks");
-  const navShell = navLinks.closest(".nav-pill-shell");
+  const navShell = navLinks.closest(".nav-shell");
   const scrollBar = document.getElementById("scrollBar");
   const sections = document.querySelectorAll("main section[id]");
 
@@ -433,7 +389,7 @@
         scrollBar.style.width = docHeight > 0 ? `${(scrollTop / docHeight) * 100}%` : "0%";
       }
 
-      let activeId = "focus";
+      let activeId = "home";
       sections.forEach((sec) => {
         if (scrollTop >= sec.offsetTop - 160) {
           activeId = sec.id;
@@ -453,7 +409,7 @@
   function runCounters() {
     if (countersAnimated) return;
     countersAnimated = true;
-    document.querySelectorAll(".metric-num").forEach((el) => {
+    document.querySelectorAll(".metric-big").forEach((el) => {
       const target = parseFloat(el.getAttribute("data-count"));
       const decimals = parseInt(el.getAttribute("data-decimals") || "0", 10);
       const suffix = el.getAttribute("data-suffix") || "";
@@ -476,7 +432,7 @@
         entries.forEach((entry) => {
           if (entry.isIntersecting) {
             entry.target.classList.add("is-visible");
-            if (entry.target.classList.contains("metrics-grid")) {
+            if (entry.target.classList.contains("about-top-grid")) {
               runCounters();
             }
             io.unobserve(entry.target);
@@ -502,22 +458,29 @@
 
       workItems.forEach((item) => {
         const show = filter === "all" || item.getAttribute("data-category") === filter;
-        item.style.display = show ? (item.classList.contains("flex-between") ? "flex" : "block") : "none";
+        item.style.display = show ? "block" : "none";
       });
     });
   });
 
   // 8. One-Click Copy Email
   const copyEmailBtn = document.getElementById("copyEmailBtn");
-  if (copyEmailBtn) {
+  const copyBtnLabel = document.getElementById("copyBtnLabel");
+  if (copyEmailBtn && copyBtnLabel) {
+    const iconCopy = copyEmailBtn.querySelector(".icon-copy");
+    const iconCheck = copyEmailBtn.querySelector(".icon-check");
     copyEmailBtn.addEventListener("click", async () => {
       try {
         await navigator.clipboard.writeText("alvianfathan6305@gmail.com");
         copyEmailBtn.classList.add("copied");
-        copyEmailBtn.textContent = currentLang === "id" ? "Tersalin ✓" : "Copied ✓";
+        if (iconCopy) iconCopy.style.display = "none";
+        if (iconCheck) iconCheck.style.display = "block";
+        copyBtnLabel.textContent = currentLang === "id" ? "Tersalin" : "Copied";
         setTimeout(() => {
           copyEmailBtn.classList.remove("copied");
-          copyEmailBtn.textContent = translations[currentLang].btn_copy;
+          if (iconCopy) iconCopy.style.display = "block";
+          if (iconCheck) iconCheck.style.display = "none";
+          copyBtnLabel.textContent = translations[currentLang].btn_copy;
         }, 2000);
       } catch {
         window.location.href = "mailto:alvianfathan6305@gmail.com";
@@ -598,7 +561,7 @@
           method: "POST",
           headers: { "Content-Type": "application/x-www-form-urlencoded" },
           body: new URLSearchParams(formData).toString()
-        }).catch(() => {});
+        }).catch(() => { });
       }
 
       const res = await fetch("https://formsubmit.co/ajax/alvianfathan6305@gmail.com", {

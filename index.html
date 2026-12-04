@@ -1,377 +1,264 @@
 <!DOCTYPE html>
-<html lang="id" data-theme="dark">
+<html lang="en">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Alvian Rizkya Fathan — Engineering Portfolio</title>
-  <meta name="description" content="Portofolio profesional Alvian Rizkya Fathan — Mahasiswa Teknik Informatika Universitas Mercu Buana (IPK 3.64) dengan fokus Backend Development, Web Application, dan Computer Networking." />
+  <title>Alvianfathan — Backend &amp; Network Developer</title>
+  <meta name="description" content="Portofolio Alvian Rizkya Fathan — Mahasiswa Teknik Informatika Universitas Mercu Buana (IPK 3.64) dengan fokus Backend Development, Web Application, dan Computer Networking." />
   <meta name="author" content="Alvian Rizkya Fathan" />
-  <meta property="og:title" content="Alvian Rizkya Fathan — Engineering Portfolio" />
-  <meta property="og:description" content="Informatics Engineering @ Universitas Mercu Buana · Backend Development (Laravel, Node.js, MySQL) &amp; Computer Networking (TCP/IP, LAN/WAN, DNS, DHCP)." />
+  <meta property="og:title" content="Alvianfathan — Backend &amp; Network Developer" />
+  <meta property="og:description" content="Informatics Engineering @ Universitas Mercu Buana · Backend Development (Laravel, Node.js, MySQL) &amp; Computer Networking." />
   <meta property="og:image" content="assets/profile.jpg?v=2" />
   <meta property="og:type" content="website" />
 
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,400;1,6..72,400&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
 
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%230d1418'/><text x='50%25' y='54%25' dominant-baseline='middle' text-anchor='middle' font-family='sans-serif' font-weight='700' font-size='42' fill='%2364b6a1'>AF</text></svg>" />
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><rect width='100' height='100' rx='20' fill='%23161a20'/><text x='50%25' y='55%25' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-weight='bold' font-size='40' fill='%230c66ff'>&lt;/&gt;</text></svg>" />
 
   <link rel="stylesheet" href="style.css" />
 </head>
-<body class="blueprint-grid">
-  <!-- Stitch Atmospheric Glows & Topographic Contours -->
-  <div class="bg-stage" aria-hidden="true">
-    <div class="ambient-orb orb-primary"></div>
-    <div class="ambient-orb orb-secondary"></div>
-    <div class="ambient-orb orb-tertiary"></div>
-    <svg class="contour-svg" viewBox="0 0 1440 720" preserveAspectRatio="xMidYMid slice" fill="none">
-      <path d="M-120 180C120 140 280 260 520 220C760 180 920 60 1180 110C1340 140 1460 210 1560 190" stroke="currentColor" stroke-width="1" />
-      <path d="M-120 260C140 210 310 340 560 290C810 240 960 120 1220 170C1380 200 1480 270 1560 250" stroke="currentColor" stroke-width="1" />
-      <path d="M-120 340C160 290 340 420 600 360C860 300 1000 180 1260 230C1420 260 1500 330 1560 310" stroke="currentColor" stroke-width="1" />
-    </svg>
-    <div class="cursor-glow" id="bgSpotlight"></div>
-  </div>
-
+<body>
   <div class="scroll-bar" id="scrollBar" aria-hidden="true"></div>
 
-  <!-- ==================== STICKY STITCH HEADER ==================== -->
+  <!-- ==================== HEADER ==================== -->
   <header class="site-header" id="navbar">
     <div class="container header-inner">
       <a href="#home" class="brand">
-        <span class="brand-dot" aria-hidden="true"></span>
+        <span class="brand-code" aria-hidden="true">&lt;/&gt;</span>
         <span class="brand-text">Alvianfathan</span>
       </a>
 
-      <nav class="nav-pill-shell" aria-label="Navigasi Utama">
-        <ul class="nav-links" id="navLinks">
-          <li><a href="#focus" class="active" data-i18n="nav_focus">Fokus</a></li>
-          <li><a href="#about" data-i18n="nav_about">Pendidikan</a></li>
-          <li><a href="#organization" data-i18n="nav_org">Organisasi</a></li>
-          <li><a href="#projects" data-i18n="nav_projects">Studi Kasus</a></li>
-          <li><a href="#skills" data-i18n="nav_skills">Keahlian</a></li>
-          <li><a href="#contact" data-i18n="nav_contact">Kontak</a></li>
-        </ul>
-      </nav>
+      <div class="header-right">
+        <nav class="nav-shell" aria-label="Navigasi Utama">
+          <ul class="nav-links" id="navLinks">
+            <li><a href="#home" class="active" data-i18n="nav_home">Home</a></li>
+            <li><a href="#about" data-i18n="nav_about">About</a></li>
+            <li><a href="#organization" data-i18n="nav_org">Organisasi</a></li>
+            <li><a href="#projects" data-i18n="nav_projects">Portfolio</a></li>
+            <li><a href="#contact" data-i18n="nav_contact">Contact</a></li>
+          </ul>
+        </nav>
 
-      <div class="header-controls">
-        <a href="assets/CV-Alvian-Rizkya-Fathan.pdf" download="CV-Alvian-Rizkya-Fathan.pdf" class="cv-pill-btn" data-i18n="nav_cv">
-          CV (PDF)
-        </a>
-        <button class="ctrl-btn" id="langToggle" type="button" aria-label="Ganti Bahasa" title="Bahasa Indonesia / English">
-          <span id="langLabel">ID</span>
-        </button>
-        <button class="ctrl-btn icon-only" id="themeToggle" type="button" aria-label="Ganti Tema Warna" title="Ubah Tema Gelap / Terang">
-          <svg id="iconSun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-            <circle cx="12" cy="12" r="4"></circle>
-            <path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M6.34 17.66l-1.41 1.41M19.07 4.93l-1.41 1.41"></path>
-          </svg>
-          <svg id="iconMoon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" style="display:none;">
-            <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path>
-          </svg>
-        </button>
-        <button class="ctrl-btn icon-only menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
-          <svg id="iconMenu" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
-            <line x1="4" y1="7" x2="20" y2="7"></line>
-            <line x1="4" y1="12" x2="20" y2="12"></line>
-            <line x1="4" y1="17" x2="20" y2="17"></line>
-          </svg>
-          <svg id="iconClose" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="display:none;">
-            <line x1="6" y1="6" x2="18" y2="18"></line>
-            <line x1="6" y1="18" x2="18" y2="6"></line>
-          </svg>
-        </button>
+        <div class="header-controls">
+          <button class="ctrl-btn" id="langToggle" type="button" aria-label="Switch Language" title="English / Bahasa Indonesia">
+            <span id="langLabel">EN</span>
+          </button>
+          <button class="ctrl-btn icon-only menu-toggle" id="menuToggle" type="button" aria-label="Menu" aria-expanded="false" aria-controls="navLinks">
+            <svg id="iconMenu" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round">
+              <line x1="4" y1="8" x2="20" y2="8"></line>
+              <line x1="4" y1="16" x2="20" y2="16"></line>
+            </svg>
+            <svg id="iconClose" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" style="display:none;">
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+              <line x1="6" y1="18" x2="18" y2="6"></line>
+            </svg>
+          </button>
+        </div>
       </div>
     </div>
   </header>
 
-  <main id="home">
-    <!-- ==================== HERO SECTION ==================== -->
-    <section class="hero-section">
-      <div class="container">
-        <div class="hero-grid-12">
-          <!-- Left 7 Columns -->
-          <div class="hero-col-7 reveal">
-            <div class="status-pill">
-              <span class="pulse-dot" aria-hidden="true"></span>
-              <span class="mono-sm" data-i18n="hero_status">Terbuka untuk Magang &amp; Posisi Entry-Level · Jakarta</span>
-            </div>
+  <main>
+    <!-- ==================== HERO SECTION (DEVELOPER X 3-COLUMN LAYOUT) ==================== -->
+    <section class="hero-section" id="home">
+      <div class="container hero-stage">
+        <!-- Left Column: Short Bar, Bold Headline, Bio & Blue Circular CTA -->
+        <div class="hero-left reveal">
+          <div class="hero-bar" aria-hidden="true"></div>
+          <h1 class="hero-title" data-i18n="hero_title">
+            I'm Alvian, a<br />Backend Developer
+          </h1>
+          <p class="hero-desc" data-i18n="hero_lead">
+            Mahasiswa Teknik Informatika di Universitas Mercu Buana (IPK 3.64) dengan fokus pengembangan aplikasi web Laravel &amp; Node.js, basis data SQL, serta jaringan komputer.
+          </p>
 
-            <div class="hero-headings">
-              <h1 class="headline-lg">Alvian Rizkya Fathan</h1>
-              <p class="hero-subtitle" data-i18n="hero_role">Backend Web Development &amp; Computer Networking</p>
-            </div>
+          <div class="hero-btn-group">
+            <a href="#about" class="scroll-circle-btn" aria-label="Gulir ke Tentang Saya">
+              <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+                <polyline points="6 9 12 15 18 9"></polyline>
+              </svg>
+            </a>
+            <a href="assets/CV-Alvian-Rizkya-Fathan.pdf" download="CV-Alvian-Rizkya-Fathan.pdf" class="hero-cv-link" data-i18n="btn_cv">
+              DOWNLOAD CV
+              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+            </a>
+          </div>
+        </div>
 
-            <p class="body-lg hero-bio" data-i18n="hero_lead">
-              Mahasiswa tingkat akhir Teknik Informatika di <em>Universitas Mercu Buana</em> (IPK 3.64/4.00) yang berfokus pada perancangan arsitektur backend menggunakan Laravel &amp; Node.js, manajemen basis data SQL, serta infrastruktur jaringan TCP/IP yang andal dan terukur.
+        <!-- Center Column: Centered Portrait Anchored to Bottom -->
+        <div class="hero-center reveal">
+          <div class="portrait-backdrop">
+            <img src="assets/profile.jpg?v=2" alt="Alvian Rizkya Fathan" loading="eager" />
+          </div>
+        </div>
+
+        <!-- Right Column: ABOUT ME, MY WORK, FOLLOW ME -->
+        <div class="hero-right reveal">
+          <div class="side-block">
+            <h2 class="side-kicker" data-i18n="side_about_kicker">ABOUT ME</h2>
+            <p class="side-text" data-i18n="side_about_text">
+              Mahasiswa S1 Teknik Informatika · Jakarta. Berpengalaman membangun sistem web terstruktur serta aktif di DPM &amp; BEM Fasilkom.
             </p>
+            <a href="#about" class="underlined-cta" data-i18n="side_about_cta">
+              LEARN MORE <span>→</span>
+            </a>
+          </div>
 
-            <div class="hero-cta-row">
-              <a href="#projects" class="btn-primary">
-                <span data-i18n="btn_explore">Lihat Studi Kasus Teknis</span>
+          <div class="side-block">
+            <h2 class="side-kicker" data-i18n="side_work_kicker">MY WORK</h2>
+            <p class="side-text" data-i18n="side_work_text">
+              Arsitektur backend Laravel &amp; Node.js, rancangan basis data MySQL, serta simulasi topologi jaringan multi-segmen TCP/IP.
+            </p>
+            <a href="#projects" class="underlined-cta" data-i18n="side_work_cta">
+              BROWSE PORTFOLIO <span>→</span>
+            </a>
+          </div>
+
+          <div class="side-block">
+            <h2 class="side-kicker" data-i18n="side_follow_kicker">FOLLOW ME</h2>
+            <div class="hero-social-icons" aria-label="Tautan Media Sosial">
+              <a href="https://www.instagram.com/alvianfathann?avpt=Y3BlZzB1amZqYXNq&utm_source=qr" target="_blank" rel="noopener noreferrer" aria-label="Instagram" title="Instagram">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/></svg>
               </a>
-              <a href="assets/CV-Alvian-Rizkya-Fathan.pdf" download="CV-Alvian-Rizkya-Fathan.pdf" class="btn-secondary">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
-                <span data-i18n="btn_cv">Unduh CV</span>
+              <a href="https://www.linkedin.com/in/alvianrizkyafathan" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn" title="LinkedIn">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+              </a>
+              <a href="https://github.com/AlvianFathan6305" target="_blank" rel="noopener noreferrer" aria-label="GitHub" title="GitHub">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.05 11.05 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+              </a>
+              <a href="https://www.tiktok.com/@alvianfathan?_r=1&_t=ZS-9Bipgiedj2S" target="_blank" rel="noopener noreferrer" aria-label="TikTok" title="TikTok">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/></svg>
               </a>
             </div>
-
-            <div class="hairline-divider" aria-hidden="true"></div>
-
-            <div class="social-pills-row" aria-label="Tautan Profil Resmi">
-              <a href="https://github.com/AlvianFathan6305" target="_blank" rel="noopener noreferrer" class="social-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/></svg>
-                <span>GitHub</span>
-              </a>
-              <a href="https://www.linkedin.com/in/alvianrizkyafathan" target="_blank" rel="noopener noreferrer" class="social-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-                <span>LinkedIn</span>
-              </a>
-              <a href="https://www.instagram.com/alvianfathann?avpt=Y3BlZzB1amZqYXNq&utm_source=qr" target="_blank" rel="noopener noreferrer" class="social-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
-                <span>Instagram</span>
-              </a>
-              <a href="https://www.tiktok.com/@alvianfathan?_r=1&_t=ZS-9Bipgiedj2S" target="_blank" rel="noopener noreferrer" class="social-pill">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
-                <span>TikTok</span>
-              </a>
-            </div>
-          </div>
-
-          <!-- Right 5 Columns: Matted Frosted Portrait Card -->
-          <figure class="hero-col-5 reveal">
-            <div class="portrait-card">
-              <div class="portrait-img-box">
-                <img src="assets/profile.jpg?v=2" alt="Alvian Rizkya Fathan" loading="eager" />
-              </div>
-              <figcaption class="portrait-footer">
-                <div class="portrait-meta">
-                  <p class="portrait-name">Alvian Rizkya Fathan</p>
-                  <p class="mono-sm text-variant">Jakarta Selatan, Indonesia</p>
-                </div>
-                <span class="portrait-badge">Teknik Informatika</span>
-              </figcaption>
-            </div>
-          </figure>
-        </div>
-
-        <!-- Bottom Hero Metrics Strip -->
-        <div class="metrics-grid reveal">
-          <div class="metric-card">
-            <p class="metric-num tone-primary" data-count="3.64" data-decimals="2">3.64</p>
-            <p class="metric-desc" data-i18n="stat_gpa">IPK Kumulatif Skala 4.00</p>
-          </div>
-          <div class="metric-card">
-            <p class="metric-num tone-light" data-count="15" data-suffix="+">15+</p>
-            <p class="metric-desc" data-i18n="stat_team">Panitia Pemilu Raya Dipimpin</p>
-          </div>
-          <div class="metric-card">
-            <p class="metric-num tone-light" data-count="10" data-suffix="+">10+</p>
-            <p class="metric-desc" data-i18n="stat_prog">Program Kerja Diaudit &amp; Diawasi</p>
-          </div>
-          <div class="metric-card">
-            <p class="metric-num tone-secondary" data-count="200" data-suffix="+">200+</p>
-            <p class="metric-desc" data-i18n="stat_event">Peserta Event Terkelola</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 01. TIGA PILAR KOMPETENSI ==================== -->
-    <section class="stitch-section" id="focus">
+    <!-- ==================== ABOUT ME & PENDIDIKAN (SURFACE ALT #232931) ==================== -->
+    <section class="section-band band-alt" id="about">
       <div class="container">
-        <div class="section-inline-head reveal">
-          <span class="num-chip">01</span>
-          <h2 class="headline-md" data-i18n="sec_focus">Tiga Pilar Kompetensi</h2>
-        </div>
-
-        <div class="pillars-grid-3">
-          <article class="frosted-card pillar-card reveal">
-            <div class="pillar-top">
-              <div class="icon-tile" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                  <ellipse cx="12" cy="5" rx="9" ry="3"></ellipse>
-                  <path d="M21 12c0 1.66-4 3-9 3s-9-1.34-9-3"></path>
-                  <path d="M3 5v14c0 1.66 4 3 9 3s9-1.34 9-3V5"></path>
-                </svg>
-              </div>
-              <h3 class="headline-sm" data-i18n="p1_title">Rekayasa Backend &amp; Database</h3>
-              <p class="body-sm text-variant" data-i18n="p1_desc">
-                Perancangan arsitektur server-side berbasis MVC, pembuatan RESTful API yang terstruktur, serta optimasi skema relasional SQL untuk integritas dan kecepatan akses data.
-              </p>
-            </div>
-            <p class="mono-sm text-secondary">Laravel · Node.js · MySQL · REST API</p>
-          </article>
-
-          <article class="frosted-card pillar-card reveal">
-            <div class="pillar-top">
-              <div class="icon-tile" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="2" y="2" width="20" height="8" rx="2" ry="2"></rect>
-                  <rect x="2" y="14" width="20" height="8" rx="2" ry="2"></rect>
-                  <line x1="6" y1="6" x2="6.01" y2="6"></line>
-                  <line x1="6" y1="18" x2="6.01" y2="18"></line>
-                </svg>
-              </div>
-              <h3 class="headline-sm" data-i18n="p2_title">Infrastruktur &amp; Diagnostik Jaringan</h3>
-              <p class="body-sm text-variant" data-i18n="p2_desc">
-                Desain topologi multi-segmen LAN/WAN, subnetting IPv4, serta konfigurasi layanan inti jaringan termasuk DNS, DHCP, dan routing untuk konektivitas yang stabil.
-              </p>
-            </div>
-            <p class="mono-sm text-secondary">TCP/IP · LAN/WAN · DNS · DHCP</p>
-          </article>
-
-          <article class="frosted-card pillar-card reveal">
-            <div class="pillar-top">
-              <div class="icon-tile" aria-hidden="true">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"></path>
-                  <circle cx="9" cy="7" r="4"></circle>
-                  <path d="M23 21v-2a4 4 0 0 0-3-3.87"></path>
-                  <path d="M16 3.13a4 4 0 0 1 0 7.75"></path>
-                </svg>
-              </div>
-              <h3 class="headline-sm" data-i18n="p3_title">Tata Kelola &amp; Kepemimpinan Tim</h3>
-              <p class="body-sm text-variant" data-i18n="p3_desc">
-                Pengalaman memimpin tim lintas divisi, mengaudit kepatuhan program kerja organisasi, serta mengelola operasional acara skala besar secara sistematis.
-              </p>
-            </div>
-            <p class="mono-sm text-secondary">Leadership · Supervision · Problem Solving</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 02. PENDIDIKAN & LATAR BELAKANG ==================== -->
-    <section class="stitch-section" id="about">
-      <div class="container section-grid-12">
-        <div class="section-col-3 reveal">
-          <span class="num-chip">02</span>
-          <h2 class="headline-md" data-i18n="sec_about">Pendidikan &amp; Latar Belakang</h2>
-          <p class="body-sm text-variant" data-i18n="edu_hint">Fondasi akademik teknik informatika dan rekayasa perangkat keras aviasi.</p>
-        </div>
-
-        <div class="section-col-9 timeline-stack">
-          <!-- Universitas Mercu Buana -->
-          <div class="timeline-entry reveal">
-            <span class="tl-dot active" aria-hidden="true"></span>
-            <article class="frosted-card">
-              <div class="card-row-between">
-                <h3 class="headline-sm">Universitas Mercu Buana</h3>
-                <span class="mono-sm text-secondary" data-i18n="edu_period">Sep 2023 – Sep 2027 (Target)</span>
-              </div>
-              <p class="card-subtitle" data-i18n="edu_degree">S1 Teknik Informatika · IPK 3.64 / 4.00</p>
-
-              <div class="chip-group">
-                <span class="surface-chip">Web Programming</span>
-                <span class="surface-chip">Database Systems</span>
-                <span class="surface-chip">Computer Networks</span>
-                <span class="surface-chip">Software Engineering</span>
-                <span class="surface-chip">Artificial Intelligence</span>
-              </div>
-
-              <ul class="stitch-list">
-                <li data-i18n="edu_pt1">Merancang aplikasi web berbasis pola arsitektur MVC dan pengelolaan basis data relasional MySQL.</li>
-                <li data-i18n="edu_pt2">Mengimplementasikan simulasi topologi jaringan multi-segmen serta konfigurasi layanan DNS dan DHCP.</li>
-                <li data-i18n="edu_pt3">Aktif dalam lembaga legislatif (DPM) dan eksekutif (BEM) mahasiswa Fakultas Ilmu Komputer.</li>
-              </ul>
-            </article>
+        <div class="about-top-grid reveal">
+          <div>
+            <p class="slash-kicker"><span class="slash">/</span> <span data-i18n="about_kicker">ABOUT ME</span></p>
+            <h2 class="section-heading-lg" data-i18n="about_headline">
+              Menggabungkan rekayasa backend, infrastruktur jaringan, dan kepemimpinan tim.
+            </h2>
+            <p class="body-muted mt-md" data-i18n="about_desc">
+              Sebagai mahasiswa Teknik Informatika di Universitas Mercu Buana, saya fokus merancang sistem sisi server yang rapi serta jaringan yang andal—ditempa melalui proyek akademik dan pengalaman organisasi mahasiswa di BEM dan DPM Fasilkom.
+            </p>
           </div>
 
-          <!-- SMKN 29 Jakarta -->
-          <div class="timeline-entry reveal">
-            <span class="tl-dot active" aria-hidden="true"></span>
-            <article class="frosted-card">
-              <div class="card-row-between">
-                <h3 class="headline-sm">SMKN 29 Jakarta</h3>
-                <span class="mono-sm text-secondary">2020 – 2023</span>
-              </div>
-              <p class="card-subtitle" data-i18n="smk_major">Jurusan Electrical Avionics</p>
+          <div class="metrics-quad">
+            <div class="metric-tile">
+              <span class="metric-big" data-count="3.64" data-decimals="2">3.64</span>
+              <span class="metric-lbl" data-i18n="stat_gpa">IPK Kumulatif (4.00)</span>
+            </div>
+            <div class="metric-tile">
+              <span class="metric-big" data-count="15" data-suffix="+">15+</span>
+              <span class="metric-lbl" data-i18n="stat_team">Panitia Pemilu Dipimpin</span>
+            </div>
+            <div class="metric-tile">
+              <span class="metric-big" data-count="10" data-suffix="+">10+</span>
+              <span class="metric-lbl" data-i18n="stat_prog">Program Kerja Diaudit</span>
+            </div>
+            <div class="metric-tile">
+              <span class="metric-big" data-count="200" data-suffix="+">200+</span>
+              <span class="metric-lbl" data-i18n="stat_event">Peserta Event Terkelola</span>
+            </div>
+          </div>
+        </div>
 
-              <ul class="stitch-list">
-                <li data-i18n="smk_pt1">Mempelajari pembacaan skematik kelistrikan aviasi dan standar keselamatan sistem instrumen pesawat.</li>
-                <li data-i18n="smk_pt2">Melakukan diagnostik perangkat keras, kalibrasi rangkaian elektronik, dan troubleshooting sistematis.</li>
+        <!-- Education Timeline -->
+        <div class="sub-block reveal">
+          <p class="slash-kicker"><span class="slash">/</span> <span data-i18n="edu_kicker">EDUCATION</span></p>
+          <div class="edu-cards-3">
+            <article class="dev-card">
+              <div class="card-top-meta">
+                <span class="mono-badge accent-blue" data-i18n="edu_period">Sep 2023 – Sep 2027</span>
+                <span class="mono-sm text-muted">IPK 3.64 / 4.00</span>
+              </div>
+              <h3 class="card-title">Universitas Mercu Buana</h3>
+              <p class="card-sub" data-i18n="edu_degree">S1 Teknik Informatika</p>
+              <ul class="dev-list">
+                <li data-i18n="edu_pt1">Aplikasi web dinamis (Laravel, Node.js, MySQL)</li>
+                <li data-i18n="edu_pt2">Topologi jaringan multi-segmen, DNS &amp; DHCP</li>
+                <li data-i18n="edu_pt3">Aktif di lembaga DPM &amp; BEM Fasilkom</li>
               </ul>
             </article>
-          </div>
 
-          <!-- SMPN 12 Jakarta -->
-          <div class="timeline-entry reveal">
-            <span class="tl-dot muted" aria-hidden="true"></span>
-            <article class="frosted-card">
-              <div class="card-row-between">
-                <h3 class="headline-sm">SMPN 12 Jakarta</h3>
-                <span class="mono-sm text-secondary">2017 – 2020</span>
+            <article class="dev-card">
+              <div class="card-top-meta">
+                <span class="mono-badge">2020 – 2023</span>
+                <span class="mono-sm text-muted">Jakarta</span>
               </div>
-              <p class="body-sm text-variant mt-xs" data-i18n="smp_desc">Pendidikan Menengah Pertama · Jakarta Selatan</p>
+              <h3 class="card-title">SMKN 29 Jakarta</h3>
+              <p class="card-sub" data-i18n="smk_major">Jurusan Electrical Avionics</p>
+              <ul class="dev-list">
+                <li data-i18n="smk_pt1">Skematik kelistrikan aviasi &amp; instrumen pesawat</li>
+                <li data-i18n="smk_pt2">Diagnostik perangkat keras &amp; troubleshooting sistem</li>
+              </ul>
+            </article>
+
+            <article class="dev-card">
+              <div class="card-top-meta">
+                <span class="mono-badge">2017 – 2020</span>
+                <span class="mono-sm text-muted">Jakarta</span>
+              </div>
+              <h3 class="card-title">SMPN 12 Jakarta</h3>
+              <p class="card-sub" data-i18n="smp_desc">Pendidikan Menengah Pertama · Jakarta Selatan</p>
             </article>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- ==================== 03. RIWAYAT ORGANISASI ==================== -->
-    <section class="stitch-section" id="organization">
-      <div class="container section-grid-12">
-        <div class="section-col-3 reveal">
-          <span class="num-chip">03</span>
-          <h2 class="headline-md" data-i18n="sec_org">Riwayat Organisasi</h2>
-          <p class="body-sm text-variant" data-i18n="org_hint">Kepemimpinan, pengawasan tata kelola, dan eksekusi operasional.</p>
-        </div>
-
-        <div class="section-col-9 timeline-stack">
-          <!-- DPM Fasilkom -->
-          <div class="timeline-entry reveal">
-            <span class="tl-dot active" aria-hidden="true"></span>
-            <article class="frosted-card">
-              <div class="card-row-between">
-                <h3 class="headline-sm">DPM Fasilkom Mercu Buana</h3>
-                <span class="mono-sm text-secondary" data-i18n="dpm_date">Sep 2025 – Sep 2026</span>
-              </div>
-              <p class="card-subtitle" data-i18n="dpm_role">Staff of Supervision Division &amp; Ketua Pelaksana Pemilu Raya 2026</p>
-
-              <div class="impact-box">
-                <div class="impact-bar" aria-hidden="true"></div>
-                <div>
-                  <p class="mono-sm text-primary" data-i18n="dpm_impact_label">Pencapaian Utama</p>
-                  <p class="body-sm text-variant mt-xs" data-i18n="dpm_impact_text">
-                    Memimpin 15+ anggota panitia Pemilu Raya Fakultas Ilmu Komputer 2026 serta mengaudit dan mengawasi 10+ program kerja organisasi kemahasiswaan agar berjalan sesuai konstitusi.
-                  </p>
-                </div>
-              </div>
-
-              <ul class="stitch-list">
-                <li data-i18n="dpm_pt1">Memantau dan mengevaluasi ketercapaian 10+ program kerja organisasi mahasiswa terhadap standar regulasi yang telah ditetapkan.</li>
-                <li data-i18n="dpm_pt2">Melakukan supervisi langsung pada 10+ aktivitas kemahasiswaan dan menyusun rekomendasi perbaikan berbasis evaluasi lapangan.</li>
-                <li data-i18n="dpm_pt3">Bertanggung jawab penuh atas perencanaan alur, pembagian tugas 15+ panitia, serta kelancaran Pemilihan Umum Raya 2026.</li>
-              </ul>
-            </article>
+    <!-- ==================== ORGANISASI & PILAR (SURFACE DARK #161a20) ==================== -->
+    <section class="section-band band-dark" id="organization">
+      <div class="container">
+        <div class="section-split reveal">
+          <div class="split-left">
+            <p class="slash-kicker"><span class="slash">/</span> <span data-i18n="org_kicker">LEADERSHIP &amp; ORGANIZATIONS</span></p>
+            <h2 class="section-heading-md" data-i18n="sec_org">Riwayat Organisasi</h2>
+            <p class="body-muted mt-sm" data-i18n="org_hint">Progresi peran dari eksekusi program di BEM hingga fungsi pengawasan dan ketua pelaksana di DPM.</p>
           </div>
 
-          <!-- BEM Fasilkom -->
-          <div class="timeline-entry reveal">
-            <span class="tl-dot active" aria-hidden="true"></span>
-            <article class="frosted-card">
-              <div class="card-row-between">
-                <h3 class="headline-sm">BEM Fasilkom Mercu Buana</h3>
-                <span class="mono-sm text-secondary">Sep 2024 – Sep 2025</span>
+          <div class="split-right org-stack">
+            <article class="dev-card">
+              <div class="card-top-meta">
+                <span class="mono-badge accent-blue" data-i18n="dpm_date">Sep 2025 – Sep 2026</span>
+                <span class="mono-sm text-muted">Jakarta, Indonesia</span>
               </div>
-              <p class="card-subtitle" data-i18n="bem_role">Staff of Student Interests and Talents Department</p>
-
-              <div class="impact-box">
-                <div class="impact-bar" aria-hidden="true"></div>
-                <div>
-                  <p class="mono-sm text-primary" data-i18n="bem_impact_label">Pencapaian Utama</p>
-                  <p class="body-sm text-variant mt-xs" data-i18n="bem_impact_text">
-                    Mengkoordinasikan 5+ kegiatan pengembangan minat dan bakat mahasiswa serta mengelola operasional Highschoolfest 2024 yang dihadiri oleh 200+ peserta.
-                  </p>
-                </div>
+              <h3 class="card-title">DPM Fasilkom Mercu Buana</h3>
+              <p class="card-sub" data-i18n="dpm_role">Staff of Supervision Division &amp; Ketua Pelaksana Pemilu Raya 2026</p>
+              <div class="callout-strip">
+                <strong data-i18n="dpm_impact_label">Pencapaian Utama:</strong>
+                <span data-i18n="dpm_impact_text">Memimpin 15+ anggota panitia Pemilu Raya 2026 serta mengaudit kepatuhan regulasi pada 10+ program kerja organisasi fakultas.</span>
               </div>
+              <ul class="dev-list">
+                <li data-i18n="dpm_pt1">Memantau dan mengevaluasi ketercapaian 10+ program kerja organisasi mahasiswa.</li>
+                <li data-i18n="dpm_pt2">Supervisi langsung 10+ aktivitas kemahasiswaan &amp; menyusun rekomendasi perbaikan.</li>
+                <li data-i18n="dpm_pt3">Bertanggung jawab penuh atas perencanaan dan eksekusi Pemilihan Umum Raya 2026.</li>
+              </ul>
+            </article>
 
-              <ul class="stitch-list">
-                <li data-i18n="bem_pt1">Merancang dan mengkoordinasikan 5+ kegiatan kemahasiswaan di bidang penyaluran minat, bakat, dan kreativitas mahasiswa.</li>
-                <li data-i18n="bem_pt2">Menjalin kolaborasi media partner bersama Highschoolfest 2024 dan terjun langsung dalam tim operasional lapangan bagi 200+ peserta.</li>
-                <li data-i18n="bem_pt3">Berkoordinasi aktif dengan 10+ rekan kepanitiaan lintas divisi dan perwakilan himpunan mahasiswa agar agenda berjalan tepat waktu.</li>
+            <article class="dev-card">
+              <div class="card-top-meta">
+                <span class="mono-badge">Sep 2024 – Sep 2025</span>
+                <span class="mono-sm text-muted">Jakarta, Indonesia</span>
+              </div>
+              <h3 class="card-title">BEM Fasilkom Mercu Buana</h3>
+              <p class="card-sub" data-i18n="bem_role">Staff of Student Interests and Talents Department</p>
+              <div class="callout-strip">
+                <strong data-i18n="bem_impact_label">Pencapaian Utama:</strong>
+                <span data-i18n="bem_impact_text">Mengkoordinasikan 5+ kegiatan minat bakat serta mengelola operasional Highschoolfest 2024 bagi 200+ peserta.</span>
+              </div>
+              <ul class="dev-list">
+                <li data-i18n="bem_pt1">Mengkoordinasikan 5+ program pengembangan minat, bakat, dan kreativitas mahasiswa.</li>
+                <li data-i18n="bem_pt2">Kolaborasi media partner &amp; operasional lapangan Highschoolfest 2024 (200+ peserta).</li>
+                <li data-i18n="bem_pt3">Koordinasi lintas divisi bersama 10+ rekan kepanitiaan dan perwakilan himpunan.</li>
               </ul>
             </article>
           </div>
@@ -379,192 +266,151 @@
       </div>
     </section>
 
-    <!-- ==================== 04. STUDI KASUS & KODE ==================== -->
-    <section class="stitch-section" id="projects">
-      <div class="container section-grid-12">
-        <div class="section-col-3 reveal">
-          <span class="num-chip">04</span>
-          <h2 class="headline-md" data-i18n="sec_projects">Studi Kasus &amp; Kode</h2>
-          <p class="body-sm text-variant" data-i18n="proj_hint">Implementasi arsitektur backend, jaringan, dan repositori terbuka.</p>
-        </div>
-
-        <div class="section-col-9 cases-stack reveal">
-          <!-- Stitch Rounded-Full Filter Tabs -->
+    <!-- ==================== PORTFOLIO / STUDI KASUS & KEAHLIAN (SURFACE ALT #232931) ==================== -->
+    <section class="section-band band-alt" id="projects">
+      <div class="container">
+        <div class="section-header-row reveal">
+          <div>
+            <p class="slash-kicker"><span class="slash">/</span> <span data-i18n="proj_kicker">PORTFOLIO &amp; CASE STUDIES</span></p>
+            <h2 class="section-heading-md" data-i18n="sec_projects">Studi Kasus &amp; Repositori</h2>
+          </div>
           <div class="filter-pills" role="tablist" aria-label="Filter Studi Kasus">
             <button class="filter-tab active" data-filter="all" type="button" data-i18n="filter_all">Semua</button>
             <button class="filter-tab" data-filter="backend" type="button">Backend &amp; Web</button>
             <button class="filter-tab" data-filter="network" type="button">Networking</button>
           </div>
+        </div>
 
-          <!-- Featured Case Study 1 (Full Width with Dual Sub-Boxes) -->
-          <article class="frosted-card work-item" data-category="backend">
-            <div class="card-row-between">
-              <span class="mono-sm text-secondary">Backend &amp; Web · Laravel / MySQL</span>
-              <span class="tag-highlight">MVC Architecture</span>
+        <div class="cases-grid-3 reveal">
+          <article class="dev-card work-item" data-category="backend">
+            <div class="card-top-meta">
+              <span class="mono-badge accent-blue">Laravel · MySQL</span>
+              <button type="button" class="case-toggle" aria-expanded="false">
+                <span data-i18n="btn_case_open">Arsitektur</span>
+                <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
             </div>
-            <h3 class="headline-sm mt-sm" data-i18n="proj1_title">Sistem Informasi &amp; Manajemen Data Berbasis Web (MVC)</h3>
-            <p class="body-sm text-variant mt-xs" data-i18n="proj1_desc">
-              Pengembangan aplikasi pengelolaan data terpusat dengan autentikasi berlapis, validasi input sisi server, dan relasi tabel MySQL yang terstruktur.
+            <h3 class="card-title" data-i18n="proj1_title">Sistem Informasi &amp; Manajemen Data (MVC)</h3>
+            <p class="body-muted mt-xs" data-i18n="proj1_desc">
+              Aplikasi pengelolaan data terpusat dengan autentikasi berlapis, validasi input sisi server, dan relasi tabel MySQL terstruktur.
             </p>
-            <div class="dual-subgrid">
-              <div class="sub-well">
-                <p class="mono-sm text-secondary" data-i18n="case_prob_label">Permasalahan</p>
-                <p class="body-sm text-variant mt-xs" data-i18n="proj1_prob">
-                  Pengelolaan data operasional secara manual rentan terhadap duplikasi entri, inkonsistensi relasi antar tabel, serta lambatnya proses pelacakan riwayat transaksi.
-                </p>
-              </div>
-              <div class="sub-well">
-                <p class="mono-sm text-primary" data-i18n="case_sol_label">Pendekatan &amp; Logika Teknis</p>
-                <p class="body-sm text-variant mt-xs" data-i18n="proj1_sol">
-                  Menerapkan pemisahan logika bisnis pada Controller dan Eloquent ORM di Laravel, validasi request berlapis, serta normalisasi skema MySQL untuk menjaga integritas referensial.
-                </p>
-              </div>
+            <div class="case-details" hidden>
+              <p class="body-sm" data-i18n="proj1_sol">
+                Pemisahan logika Controller &amp; Eloquent ORM Laravel, middleware autentikasi, dan normalisasi skema MySQL untuk integritas referensial.
+              </p>
             </div>
           </article>
 
-          <!-- Case Studies 2 & 3 Side-by-Side Grid -->
-          <div class="cases-subgrid-2">
-            <!-- Case Study 2: Networking + Stitch SVG Topology Mini-Diagram -->
-            <article class="frosted-card work-item flex-between" data-category="network">
-              <div>
-                <div class="card-row-between">
-                  <span class="mono-sm text-secondary">Networking · TCP/IP</span>
-                  <button type="button" class="case-toggle" aria-expanded="false">
-                    <span data-i18n="btn_case_open">Arsitektur</span>
-                    <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-                  </button>
-                </div>
-                <h3 class="headline-sm mt-sm" data-i18n="proj2_title">Perancangan Topologi Multi-Segmen LAN/WAN &amp; Layanan Inti</h3>
-                <p class="body-sm text-variant mt-xs" data-i18n="proj2_desc">
-                  Simulasi dan konfigurasi subnetting IPv4, routing antar segmen, serta penyediaan layanan DNS dan DHCP otomatis untuk efisiensi alokasi alamat jaringan.
-                </p>
-                <div class="case-details" hidden>
-                  <p class="body-sm text-variant" data-i18n="proj2_sol">
-                    Menghitung alokasi blok IPv4 sesuai kapasitas tiap segmen, menghubungkan antar-jaringan melalui perutean LAN/WAN, serta memvalidasi jalur paket end-to-end.
-                  </p>
-                </div>
-              </div>
-
-              <svg aria-label="Diagram Topologi Jaringan" class="topology-svg" fill="none" viewBox="0 0 320 76">
-                <rect x="128" y="6" width="64" height="22" rx="5" stroke="currentColor" stroke-width="1.4" />
-                <text x="160" y="20" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9" text-anchor="middle">ROUTER</text>
-                <line x1="160" y1="28" x2="58" y2="48" stroke="currentColor" stroke-dasharray="3 2" stroke-width="1.2" />
-                <line x1="160" y1="28" x2="160" y2="48" stroke="currentColor" stroke-dasharray="3 2" stroke-width="1.2" />
-                <line x1="160" y1="28" x2="262" y2="48" stroke="currentColor" stroke-dasharray="3 2" stroke-width="1.2" />
-                <rect x="18" y="48" width="80" height="20" rx="4" stroke="currentColor" stroke-width="1.2" />
-                <text x="58" y="61" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">LAN A (DHCP)</text>
-                <rect x="120" y="48" width="80" height="20" rx="4" stroke="currentColor" stroke-width="1.2" />
-                <text x="160" y="61" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">DNS SERVER</text>
-                <rect x="222" y="48" width="80" height="20" rx="4" stroke="currentColor" stroke-width="1.2" />
-                <text x="262" y="61" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">LAN B (WAN)</text>
-              </svg>
-            </article>
-
-            <!-- Case Study 3: Node.js & Static Web -->
-            <article class="frosted-card work-item flex-between" data-category="backend">
-              <div>
-                <div class="card-row-between">
-                  <span class="mono-sm text-secondary">Backend &amp; Web · Node.js</span>
-                  <button type="button" class="case-toggle" aria-expanded="false">
-                    <span data-i18n="btn_case_open">Arsitektur</span>
-                    <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
-                  </button>
-                </div>
-                <h3 class="headline-sm mt-sm" data-i18n="proj3_title">Layanan API Node.js &amp; Web Portfolio Statis Berperforma Tinggi</h3>
-                <p class="body-sm text-variant mt-xs" data-i18n="proj3_desc">
-                  Pengembangan endpoint RESTful ringan berbasis Node.js dengan respons JSON terstandarisasi serta antarmuka statis tanpa ketergantungan library berat.
-                </p>
-                <div class="case-details" hidden>
-                  <p class="body-sm text-variant" data-i18n="proj3_sol">
-                    Menggunakan HTML/CSS/JS modular murni, menarik metadata repositori dinamis lewat GitHub REST API (async/await), dan terhubung ke CI/CD otomatis Netlify.
-                  </p>
-                </div>
-              </div>
-
-              <div class="chip-group mt-md">
-                <span class="surface-chip">Node.js</span>
-                <span class="surface-chip">REST API</span>
-                <span class="surface-chip">HTML / CSS / JS</span>
-                <span class="surface-chip">Netlify CI/CD</span>
-              </div>
-            </article>
-          </div>
-
-          <!-- GitHub Repository Sync Card -->
-          <div class="frosted-card">
-            <div class="card-row-between mb-md">
-              <h3 class="repo-box-heading" data-i18n="gh_heading">Sinkronisasi Repositori GitHub</h3>
-              <a href="https://github.com/AlvianFathan6305" target="_blank" rel="noopener noreferrer" class="mono-sm text-primary link-hover">
-                github.com/AlvianFathan6305 <span class="ext-arrow">↗</span>
-              </a>
+          <article class="dev-card work-item" data-category="network">
+            <div class="card-top-meta">
+              <span class="mono-badge accent-blue">TCP/IP · DNS · DHCP</span>
+              <button type="button" class="case-toggle" aria-expanded="false">
+                <span data-i18n="btn_case_open">Arsitektur</span>
+                <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
             </div>
-            <div class="repo-list" id="githubReposGrid">
-              <div class="repo-row">
-                <span class="mono-sm text-variant">Memuat daftar repositori...</span>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- ==================== 05. PETA KEAHLIAN ==================== -->
-    <section class="stitch-section" id="skills">
-      <div class="container section-grid-12">
-        <div class="section-col-3 reveal">
-          <span class="num-chip">05</span>
-          <h2 class="headline-md" data-i18n="sec_skills">Peta Keahlian</h2>
-          <p class="body-sm text-variant" data-i18n="skill_hint">Klik pada setiap keahlian untuk melihat detail implementasi.</p>
-        </div>
-
-        <div class="section-col-9 skills-stack reveal">
-          <!-- Stitch Inspector Box -->
-          <div class="frosted-card inspector-card" id="skillDetailBox" aria-live="polite">
-            <div class="card-row-between">
-              <span class="mono-sm text-primary" data-i18n="inspector_label">Inspektor Keahlian</span>
-              <span class="surface-chip text-secondary" id="skillDetailCat">Backend &amp; Web</span>
-            </div>
-            <h3 class="headline-sm mt-sm" id="skillDetailName">Laravel</h3>
-            <p class="body-sm text-variant mt-xs" id="skillDetailDesc">
-              Digunakan untuk merancang arsitektur aplikasi web berpola MVC, autentikasi &amp; otorisasi pengguna, validasi request, serta pengelolaan relasi database Eloquent/MySQL.
+            <h3 class="card-title" data-i18n="proj2_title">Topologi Multi-Segmen LAN/WAN</h3>
+            <p class="body-muted mt-xs" data-i18n="proj2_desc">
+              Simulasi subnetting IPv4, perutean antar segmen, serta otomasi layanan DNS dan DHCP untuk konektivitas stabil.
             </p>
+            <div class="case-details" hidden>
+              <p class="body-sm" data-i18n="proj2_sol">
+                Alokasi blok IPv4 tiap segmen, routing LAN/WAN, DHCP pool terpusat, dan verifikasi jalur paket end-to-end.
+              </p>
+            </div>
+            <svg aria-label="Diagram Topologi Jaringan" class="topology-svg" fill="none" viewBox="0 0 320 76">
+              <rect x="128" y="6" width="64" height="22" rx="5" stroke="currentColor" stroke-width="1.4" />
+              <text x="160" y="20" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="9" text-anchor="middle">ROUTER</text>
+              <line x1="160" y1="28" x2="58" y2="48" stroke="currentColor" stroke-dasharray="3 2" stroke-width="1.2" />
+              <line x1="160" y1="28" x2="160" y2="48" stroke="currentColor" stroke-dasharray="3 2" stroke-width="1.2" />
+              <line x1="160" y1="28" x2="262" y2="48" stroke="currentColor" stroke-dasharray="3 2" stroke-width="1.2" />
+              <rect x="18" y="48" width="80" height="20" rx="4" stroke="currentColor" stroke-width="1.2" />
+              <text x="58" y="61" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">LAN A (DHCP)</text>
+              <rect x="120" y="48" width="80" height="20" rx="4" stroke="currentColor" stroke-width="1.2" />
+              <text x="160" y="61" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">DNS SERVER</text>
+              <rect x="222" y="48" width="80" height="20" rx="4" stroke="currentColor" stroke-width="1.2" />
+              <text x="262" y="61" fill="currentColor" font-family="JetBrains Mono, monospace" font-size="8" text-anchor="middle">LAN B (WAN)</text>
+            </svg>
+          </article>
+
+          <article class="dev-card work-item" data-category="backend">
+            <div class="card-top-meta">
+              <span class="mono-badge accent-blue">Node.js · Vanilla JS</span>
+              <button type="button" class="case-toggle" aria-expanded="false">
+                <span data-i18n="btn_case_open">Arsitektur</span>
+                <svg class="chevron" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="6 9 12 15 18 9"/></svg>
+              </button>
+            </div>
+            <h3 class="card-title" data-i18n="proj3_title">Layanan API Node.js &amp; Web Statis</h3>
+            <p class="body-muted mt-xs" data-i18n="proj3_desc">
+              Endpoint RESTful ringan berbasis Node.js dengan respons JSON terstandarisasi dan portofolio cepat tanpa framework berat.
+            </p>
+            <div class="case-details" hidden>
+              <p class="body-sm" data-i18n="proj3_sol">
+                HTML/CSS/JS modular murni, sinkronisasi repositori via GitHub REST API (async/await), dan auto-deploy ke Netlify.
+              </p>
+            </div>
+          </article>
+        </div>
+
+        <!-- GitHub Live Sync -->
+        <div class="dev-card mt-lg reveal">
+          <div class="card-top-meta">
+            <h3 class="card-title" data-i18n="gh_heading">Sinkronisasi Repositori GitHub</h3>
+            <a href="https://github.com/AlvianFathan6305" target="_blank" rel="noopener noreferrer" class="underlined-cta">
+              github.com/AlvianFathan6305 →
+            </a>
           </div>
+          <div class="repo-list mt-md" id="githubReposGrid">
+            <div class="repo-row"><span class="mono-sm text-muted">Memuat daftar repositori...</span></div>
+          </div>
+        </div>
 
-          <!-- 3 Grouped Frosted Skill Containers -->
-          <div class="skill-groups">
-            <div class="skill-group-card">
-              <p class="mono-sm text-variant mb-sm" data-i18n="skill_cat1">Backend &amp; Web</p>
-              <div class="pill-wrap">
-                <button type="button" class="skill-pill active" data-skill="Laravel" data-cat="Backend & Web">Laravel</button>
-                <button type="button" class="skill-pill" data-skill="Node.js" data-cat="Backend & Web">Node.js</button>
-                <button type="button" class="skill-pill" data-skill="MySQL" data-cat="Database">MySQL</button>
-                <button type="button" class="skill-pill" data-skill="SQL" data-cat="Database">SQL</button>
-                <button type="button" class="skill-pill" data-skill="HTML5 & CSS3" data-cat="Frontend">HTML5 &amp; CSS3</button>
-                <button type="button" class="skill-pill" data-skill="JavaScript" data-cat="Frontend / Logic">JavaScript</button>
-                <button type="button" class="skill-pill" data-skill="Git" data-cat="Workflow">Git &amp; GitHub</button>
-              </div>
+        <!-- Skills Matrix -->
+        <div class="sub-block reveal" id="skills">
+          <p class="slash-kicker"><span class="slash">/</span> <span data-i18n="skills_kicker">SKILLS &amp; STACK</span></p>
+          <div class="skills-split">
+            <div class="dev-card inspector-box" id="skillDetailBox" aria-live="polite">
+              <span class="mono-badge accent-blue" id="skillDetailCat">Backend &amp; Web</span>
+              <h3 class="card-title mt-sm" id="skillDetailName">Laravel</h3>
+              <p class="body-muted mt-xs" id="skillDetailDesc">
+                Pengembangan aplikasi web skala menengah menggunakan pola arsitektur MVC, Eloquent ORM, autentikasi &amp; middleware, serta manajemen migrasi basis data MySQL.
+              </p>
             </div>
 
-            <div class="skill-group-card">
-              <p class="mono-sm text-variant mb-sm" data-i18n="skill_cat2">Jaringan Komputer</p>
-              <div class="pill-wrap">
-                <button type="button" class="skill-pill" data-skill="TCP/IP" data-cat="Jaringan Komputer">TCP/IP</button>
-                <button type="button" class="skill-pill" data-skill="LAN / WAN" data-cat="Jaringan Komputer">LAN / WAN</button>
-                <button type="button" class="skill-pill" data-skill="DNS" data-cat="Network Services">DNS</button>
-                <button type="button" class="skill-pill" data-skill="DHCP" data-cat="Network Services">DHCP</button>
-                <button type="button" class="skill-pill" data-skill="Troubleshooting" data-cat="Diagnostics">Network Troubleshooting</button>
+            <div class="skill-groups">
+              <div class="skill-row-card">
+                <span class="mono-sm text-muted" data-i18n="skill_cat1">Backend &amp; Web</span>
+                <div class="pill-wrap">
+                  <button type="button" class="skill-pill active" data-skill="Laravel" data-cat="Backend & Web">Laravel</button>
+                  <button type="button" class="skill-pill" data-skill="Node.js" data-cat="Backend & Web">Node.js</button>
+                  <button type="button" class="skill-pill" data-skill="MySQL" data-cat="Database">MySQL</button>
+                  <button type="button" class="skill-pill" data-skill="SQL" data-cat="Database">SQL</button>
+                  <button type="button" class="skill-pill" data-skill="HTML5 & CSS3" data-cat="Frontend">HTML5 &amp; CSS3</button>
+                  <button type="button" class="skill-pill" data-skill="JavaScript" data-cat="Frontend / Logic">JavaScript</button>
+                  <button type="button" class="skill-pill" data-skill="Git" data-cat="Workflow">Git &amp; GitHub</button>
+                </div>
               </div>
-            </div>
-
-            <div class="skill-group-card">
-              <p class="mono-sm text-variant mb-sm" data-i18n="skill_cat3">Manajerial &amp; Tim</p>
-              <div class="pill-wrap">
-                <button type="button" class="skill-pill" data-skill="Leadership" data-cat="Manajerial & Tim">Leadership</button>
-                <button type="button" class="skill-pill" data-skill="Teamwork" data-cat="Kolaborasi">Teamwork</button>
-                <button type="button" class="skill-pill" data-skill="Communication" data-cat="Kolaborasi">Communication</button>
-                <button type="button" class="skill-pill" data-skill="Problem Solving" data-cat="Analitis">Problem Solving</button>
-                <button type="button" class="skill-pill" data-skill="Time Management" data-cat="Eksekusi">Time Management</button>
-                <button type="button" class="skill-pill" data-skill="Event Management" data-cat="Operasional">Event Management</button>
+              <div class="skill-row-card">
+                <span class="mono-sm text-muted" data-i18n="skill_cat2">Jaringan Komputer</span>
+                <div class="pill-wrap">
+                  <button type="button" class="skill-pill" data-skill="TCP/IP" data-cat="Jaringan Komputer">TCP/IP</button>
+                  <button type="button" class="skill-pill" data-skill="LAN / WAN" data-cat="Jaringan Komputer">LAN / WAN</button>
+                  <button type="button" class="skill-pill" data-skill="DNS" data-cat="Network Services">DNS</button>
+                  <button type="button" class="skill-pill" data-skill="DHCP" data-cat="Network Services">DHCP</button>
+                  <button type="button" class="skill-pill" data-skill="Troubleshooting" data-cat="Diagnostics">Troubleshooting</button>
+                </div>
+              </div>
+              <div class="skill-row-card">
+                <span class="mono-sm text-muted" data-i18n="skill_cat3">Manajerial &amp; Tim</span>
+                <div class="pill-wrap">
+                  <button type="button" class="skill-pill" data-skill="Leadership" data-cat="Manajerial">Leadership</button>
+                  <button type="button" class="skill-pill" data-skill="Teamwork" data-cat="Kolaborasi">Teamwork</button>
+                  <button type="button" class="skill-pill" data-skill="Communication" data-cat="Kolaborasi">Communication</button>
+                  <button type="button" class="skill-pill" data-skill="Problem Solving" data-cat="Analitis">Problem Solving</button>
+                  <button type="button" class="skill-pill" data-skill="Time Management" data-cat="Eksekusi">Time Management</button>
+                  <button type="button" class="skill-pill" data-skill="Event Management" data-cat="Operasional">Event Management</button>
+                </div>
               </div>
             </div>
           </div>
@@ -572,79 +418,100 @@
       </div>
     </section>
 
-    <!-- ==================== 06. KONTAK ==================== -->
-    <section class="stitch-section" id="contact">
-      <div class="container section-grid-12">
-        <div class="section-col-3 reveal">
-          <span class="num-chip">06</span>
-          <h2 class="headline-md" data-i18n="sec_contact">Kontak</h2>
-          <p class="body-sm text-variant" data-i18n="contact_intro">Terbuka untuk diskusi teknis, kolaborasi proyek, dan peluang magang.</p>
-        </div>
 
-        <div class="section-col-9 contact-grid-2 reveal">
-          <!-- Left Frosted Directory Card -->
-          <div class="frosted-card contact-dir-card">
-            <h3 class="headline-sm" data-i18n="contact_heading">Direktori Kontak</h3>
+    <!-- ==================== KONTAK (SURFACE DARK #161a20) ==================== -->
+    <section class="section-band band-dark" id="contact">
+      <div class="container">
+        <div class="section-split reveal">
+          <div class="split-left">
+            <p class="slash-kicker"><span class="slash">/</span> <span data-i18n="contact_kicker">GET IN TOUCH</span></p>
+            <h2 class="section-heading-md" data-i18n="sec_contact">Kontak</h2>
+            <p class="body-muted mt-sm" data-i18n="contact_intro">Terbuka untuk diskusi teknis, kolaborasi proyek web/jaringan, dan peluang magang.</p>
 
-            <div class="dir-email-box">
-              <div class="min-w-0">
-                <p class="mono-sm text-variant">Email</p>
-                <a href="mailto:alvianfathan6305@gmail.com" class="dir-email-link" id="emailText">alvianfathan6305@gmail.com</a>
+            <div class="contact-dir mt-lg">
+              <div class="dir-email-box">
+                <div class="dir-email-left min-w-0">
+                  <span class="dir-icon-badge" aria-hidden="true">
+                    <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                  </span>
+                  <div class="min-w-0">
+                    <span class="mono-sm text-muted">Email</span>
+                    <a href="mailto:alvianfathan6305@gmail.com" class="dir-email-link" id="emailText">alvianfathan6305@gmail.com</a>
+                  </div>
+                </div>
+                <button type="button" class="copy-btn" id="copyEmailBtn" aria-label="Salin alamat email">
+                  <svg class="icon-copy" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                  <svg class="icon-check" width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" style="display:none;"><polyline points="20 6 9 17 4 12"/></svg>
+                  <span id="copyBtnLabel" data-i18n="btn_copy">Salin</span>
+                </button>
               </div>
-              <button type="button" class="copy-pill" id="copyEmailBtn" data-i18n="btn_copy">Salin</button>
-            </div>
 
-            <div class="dir-links-stack">
-              <a href="https://www.linkedin.com/in/alvianrizkyafathan" target="_blank" rel="noopener noreferrer" class="dir-card-link">
-                <span class="mono-sm text-variant">LinkedIn</span>
-                <span class="mono-md text-primary">in/alvianrizkyafathan <span class="ext-arrow">↗</span></span>
-              </a>
-              <a href="https://github.com/AlvianFathan6305" target="_blank" rel="noopener noreferrer" class="dir-card-link">
-                <span class="mono-sm text-variant">GitHub</span>
-                <span class="mono-md text-primary">AlvianFathan6305 <span class="ext-arrow">↗</span></span>
-              </a>
-              <a href="https://www.instagram.com/alvianfathann?avpt=Y3BlZzB1amZqYXNq&utm_source=qr" target="_blank" rel="noopener noreferrer" class="dir-card-link">
-                <span class="mono-sm text-variant">Instagram</span>
-                <span class="mono-md text-primary">@alvianfathann <span class="ext-arrow">↗</span></span>
-              </a>
-              <a href="https://www.tiktok.com/@alvianfathan?_r=1&_t=ZS-9Bipgiedj2S" target="_blank" rel="noopener noreferrer" class="dir-card-link">
-                <span class="mono-sm text-variant">TikTok</span>
-                <span class="mono-md text-primary">@alvianfathan <span class="ext-arrow">↗</span></span>
-              </a>
+              <div class="dir-links">
+                <a href="https://www.linkedin.com/in/alvianrizkyafathan" target="_blank" rel="noopener noreferrer" class="dir-row">
+                  <span class="dir-platform">LinkedIn</span>
+                  <span class="dir-user mono-sm text-blue">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 3a2 2 0 0 1 2 2v14a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h14m-.5 15.5v-5.3a3.26 3.26 0 0 0-3.26-3.26c-.85 0-1.84.52-2.28 1.3v-1.11h-2.79v8.37h2.79v-4.93c0-.77.62-1.4 1.39-1.4a1.4 1.4 0 0 1 1.4 1.4v4.93h2.75M6.88 8.56a1.68 1.68 0 0 0 1.68-1.68c0-.93-.75-1.69-1.68-1.69a1.69 1.69 0 0 0-1.69 1.69c0 .93.76 1.68 1.69 1.68m1.39 9.94v-8.37H5.5v8.37h2.77Z"/></svg>
+                    <span>in/alvianrizkyafathan</span>
+                  </span>
+                </a>
+                <a href="https://github.com/AlvianFathan6305" target="_blank" rel="noopener noreferrer" class="dir-row">
+                  <span class="dir-platform">GitHub</span>
+                  <span class="dir-user mono-sm text-blue">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.58.11.79-.25.79-.56 0-.28-.01-1.02-.02-2-3.2.7-3.88-1.54-3.88-1.54-.52-1.33-1.28-1.69-1.28-1.69-1.05-.71.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.25.73-1.54-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.18-3.08-.12-.29-.51-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11.05 11.05 0 0 1 5.78 0c2.2-1.49 3.16-1.18 3.16-1.18.63 1.59.24 2.76.12 3.05.74.8 1.18 1.83 1.18 3.08 0 4.41-2.69 5.38-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.79-.01 3.17 0 .31.21.68.8.56A11.51 11.51 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/></svg>
+                    <span>AlvianFathan6305</span>
+                  </span>
+                </a>
+                <a href="https://www.instagram.com/alvianfathann?avpt=Y3BlZzB1amZqYXNq&utm_source=qr" target="_blank" rel="noopener noreferrer" class="dir-row">
+                  <span class="dir-platform">Instagram</span>
+                  <span class="dir-user mono-sm text-blue">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M7.8 2h8.4C19.4 2 22 4.6 22 7.8v8.4a5.8 5.8 0 0 1-5.8 5.8H7.8C4.6 22 2 19.4 2 16.2V7.8A5.8 5.8 0 0 1 7.8 2m-.2 2A3.6 3.6 0 0 0 4 7.6v8.8C4 18.39 5.61 20 7.6 20h8.8a3.6 3.6 0 0 0 3.6-3.6V7.6C20 5.61 18.39 4 16.4 4H7.6m9.65 1.5a1.25 1.25 0 0 1 1.25 1.25A1.25 1.25 0 0 1 17.25 8 1.25 1.25 0 0 1 16 6.75a1.25 1.25 0 0 1 1.25-1.25M12 7a5 5 0 0 1 5 5 5 5 0 0 1-5 5 5 5 0 0 1-5-5 5 5 0 0 1 5-5m0 2a3 3 0 0 0-3 3 3 3 0 0 0 3 3 3 3 0 0 0 3-3 3 3 0 0 0-3-3Z"/></svg>
+                    <span>@alvianfathann</span>
+                  </span>
+                </a>
+                <a href="https://www.tiktok.com/@alvianfathan?_r=1&_t=ZS-9Bipgiedj2S" target="_blank" rel="noopener noreferrer" class="dir-row">
+                  <span class="dir-platform">TikTok</span>
+                  <span class="dir-user mono-sm text-blue">
+                    <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.6 5.82s.51.5 0 0A4.28 4.28 0 0 1 15.54 3h-3.09v12.4a2.59 2.59 0 0 1-2.59 2.5c-1.42 0-2.6-1.16-2.6-2.6 0-1.72 1.66-3.01 3.37-2.48V9.66c-3.45-.46-6.47 2.22-6.47 5.64 0 3.33 2.76 5.7 5.69 5.7 3.14 0 5.69-2.55 5.69-5.7V9.01a7.35 7.35 0 0 0 4.3 1.38V7.3s-1.88.09-3.24-1.48Z"/></svg>
+                    <span>@alvianfathan</span>
+                  </span>
+                </a>
+              </div>
             </div>
           </div>
 
-          <!-- Right Frosted Contact Form -->
-          <form class="frosted-card stitch-form" id="contactForm" action="https://formsubmit.co/alvianfathan6305@gmail.com" name="portfolio-contact" method="POST" data-netlify="true">
-            <input type="hidden" name="form-name" value="portfolio-contact" />
-            <input type="hidden" name="_template" value="table" />
-            <input type="hidden" name="_captcha" value="false" />
+          <div class="split-right">
+            <form class="dev-card dev-form" id="contactForm" action="https://formsubmit.co/alvianfathan6305@gmail.com" name="portfolio-contact" method="POST" data-netlify="true">
+              <input type="hidden" name="form-name" value="portfolio-contact" />
+              <input type="hidden" name="_template" value="table" />
+              <input type="hidden" name="_captcha" value="false" />
 
-            <h3 class="headline-sm" data-i18n="form_title">Kirim Pesan</h3>
+              <h3 class="card-title" data-i18n="form_title">Kirim Pesan</h3>
 
-            <div class="form-field">
-              <label for="senderName" class="mono-sm text-variant" data-i18n="form_name">Nama Lengkap</label>
-              <input type="text" id="senderName" name="name" placeholder="Masukkan nama Anda" required />
-            </div>
+              <div class="form-row-2">
+                <div class="form-field">
+                  <label for="senderName" class="mono-sm text-muted" data-i18n="form_name">Nama Lengkap</label>
+                  <input type="text" id="senderName" name="name" placeholder="Masukkan nama Anda" required />
+                </div>
+                <div class="form-field">
+                  <label for="senderEmail" class="mono-sm text-muted" data-i18n="form_email">Alamat Email</label>
+                  <input type="email" id="senderEmail" name="email" placeholder="nama@perusahaan.com" required />
+                </div>
+              </div>
 
-            <div class="form-field">
-              <label for="senderEmail" class="mono-sm text-variant" data-i18n="form_email">Alamat Email</label>
-              <input type="email" id="senderEmail" name="email" placeholder="nama@perusahaan.com" required />
-            </div>
+              <div class="form-field">
+                <label for="senderSubject" class="mono-sm text-muted" data-i18n="form_subject">Subjek Keperluan</label>
+                <input type="text" id="senderSubject" name="subject" placeholder="Magang / Kolaborasi Proyek" required />
+              </div>
 
-            <div class="form-field">
-              <label for="senderSubject" class="mono-sm text-variant" data-i18n="form_subject">Subjek Keperluan</label>
-              <input type="text" id="senderSubject" name="subject" placeholder="Magang / Kolaborasi Proyek" required />
-            </div>
+              <div class="form-field">
+                <label for="senderMessage" class="mono-sm text-muted" data-i18n="form_msg">Pesan</label>
+                <textarea id="senderMessage" name="message" rows="4" placeholder="Tuliskan detail pesan Anda..." required></textarea>
+              </div>
 
-            <div class="form-field">
-              <label for="senderMessage" class="mono-sm text-variant" data-i18n="form_msg">Pesan</label>
-              <textarea id="senderMessage" name="message" rows="3" placeholder="Tuliskan detail pesan Anda..." required></textarea>
-            </div>
-
-            <button type="submit" class="btn-submit" data-i18n="form_submit">Kirim Pesan</button>
-            <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
-          </form>
+              <button type="submit" class="btn-blue full-w" data-i18n="form_submit">Kirim Pesan</button>
+              <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+            </form>
+          </div>
         </div>
       </div>
     </section>
@@ -652,8 +519,12 @@
 
   <!-- ==================== FOOTER ==================== -->
   <footer class="site-footer">
-    <div class="container footer-center">
-      <span class="mono-sm text-variant">© <span id="currentYear">2026</span> Alvian Rizkya Fathan · Jakarta Selatan</span>
+    <div class="container footer-inner">
+      <div class="brand">
+        <span class="brand-code" aria-hidden="true">&lt;/&gt;</span>
+        <span class="brand-text">Alvianfathan</span>
+      </div>
+      <span class="mono-sm text-muted">© <span id="currentYear">2026</span> Alvian Rizkya Fathan · Jakarta Selatan</span>
     </div>
   </footer>
 
