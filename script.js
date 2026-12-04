@@ -87,11 +87,16 @@
       contact_intro: "Terbuka untuk diskusi teknis, kolaborasi proyek web/jaringan, dan peluang magang.",
       btn_copy: "Salin",
       form_title: "Kirim Pesan",
+      form_note: "Langsung masuk ke alvianfathan6305@gmail.com · Dibalas maksimal 24 jam",
       form_name: "Nama Lengkap",
       form_email: "Alamat Email",
       form_subject: "Subjek Keperluan",
       form_msg: "Pesan",
-      form_submit: "Kirim Pesan"
+      form_submit: "Kirim Pesan",
+      ph_name: "Masukkan nama atau instansi Anda",
+      ph_email: "nama@perusahaan.com",
+      ph_subject: "Magang / Kolaborasi Proyek",
+      ph_msg: "Tuliskan detail keperluan atau pesan Anda..."
     },
     en: {
       nav_home: "Home",
@@ -177,12 +182,17 @@
       sec_contact: "Contact",
       contact_intro: "Open to technical discussions, web/networking project collaborations, and internship opportunities.",
       btn_copy: "Copy",
-      form_title: "Send Message",
+      form_title: "Send a Message",
+      form_note: "Direct to alvianfathan6305@gmail.com · Typically replies within 24 hours",
       form_name: "Full Name",
       form_email: "Email Address",
       form_subject: "Subject",
       form_msg: "Message",
-      form_submit: "Send Message"
+      form_submit: "Send Message",
+      ph_name: "Your name or organization",
+      ph_email: "name@company.com",
+      ph_subject: "Internship / Project Collaboration",
+      ph_msg: "Write your message or project details..."
     }
   };
 
@@ -335,6 +345,16 @@
     if (skillDescriptions[activeSkill] && skillDetailDesc) {
       skillDetailDesc.textContent = skillDescriptions[activeSkill][lang];
     }
+
+    const nameInput = document.getElementById("senderName");
+    const emailInput = document.getElementById("senderEmail");
+    const subjectInput = document.getElementById("senderSubject");
+    const msgInput = document.getElementById("senderMessage");
+    if (nameInput) nameInput.placeholder = dict.ph_name;
+    if (emailInput) emailInput.placeholder = dict.ph_email;
+    if (subjectInput) subjectInput.placeholder = dict.ph_subject;
+    if (msgInput) msgInput.placeholder = dict.ph_msg;
+
     updateCaseButtonsLanguage();
   }
   applyLanguage(currentLang);
@@ -543,10 +563,12 @@
 
   contactForm.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const submitBtn = contactForm.querySelector('button[type="submit"]');
-    const originalBtnText = submitBtn.textContent;
-    submitBtn.disabled = true;
-    submitBtn.textContent = currentLang === "id" ? "Mengirim..." : "Sending...";
+    const submitBtn = document.getElementById("sendSubmitBtn");
+    const sendBtnLabel = document.getElementById("sendBtnLabel");
+    const originalBtnText = sendBtnLabel ? sendBtnLabel.textContent : "";
+    if (submitBtn) submitBtn.disabled = true;
+    if (sendBtnLabel) sendBtnLabel.textContent = currentLang === "id" ? "Mengirim..." : "Sending...";
+    formStatus.classList.remove("is-sent");
     formStatus.textContent = "";
 
     const formData = new FormData(contactForm);
@@ -582,6 +604,7 @@
 
       if (!res.ok) throw new Error("Email endpoint unavailable");
 
+      formStatus.classList.add("is-sent");
       formStatus.textContent =
         currentLang === "id"
           ? "Pesan berhasil dikirim ke alvianfathan6305@gmail.com."
@@ -592,13 +615,14 @@
         subject
       )}&body=${encodeURIComponent(`Nama: ${name}\nEmail: ${email}\n\n${message}`)}`;
       window.location.href = mailto;
+      formStatus.classList.add("is-sent");
       formStatus.textContent =
         currentLang === "id"
           ? "Membuka aplikasi email menuju alvianfathan6305@gmail.com..."
           : "Opening email client to alvianfathan6305@gmail.com...";
     } finally {
-      submitBtn.disabled = false;
-      submitBtn.textContent = originalBtnText;
+      if (submitBtn) submitBtn.disabled = false;
+      if (sendBtnLabel) sendBtnLabel.textContent = originalBtnText;
     }
   });
 
