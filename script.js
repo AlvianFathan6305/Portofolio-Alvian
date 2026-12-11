@@ -29,6 +29,17 @@
       stat_team: "Panitia Pemilu Dipimpin",
       stat_prog: "Program Kerja Diaudit",
       stat_event: "Peserta Event Terkelola",
+      ribbon_label: "TEKNOLOGI UTAMA",
+      pillars_kicker: "NILAI YANG SAYA BAWA",
+      pil1_title: "Arsitektur Backend & API",
+      pil1_desc:
+        "Merancang logika sisi server berpola MVC di Laravel serta layanan REST JSON asinkron di Node.js dengan validasi dan middleware autentikasi.",
+      pil2_title: "Basis Data & Integritas Data",
+      pil2_desc:
+        "Menyusun skema tabel relasional MySQL yang ternormalisasi, foreign-key terukur, serta kueri SQL yang efisien untuk pelaporan data.",
+      pil3_title: "Infrastruktur & Sistem Jaringan",
+      pil3_desc:
+        "Konfigurasi subnetting IPv4, perutean LAN/WAN, layanan DNS & DHCP, serta pelacakan gangguan konektivitas antar-lapisan jaringan.",
       edu_kicker: "EDUCATION",
       edu_degree: "S1 Teknik Informatika",
       edu_period: "Sep 2023 – Sep 2027",
@@ -82,6 +93,30 @@
       skill_cat1: "Backend & Web",
       skill_cat2: "Jaringan Komputer",
       skill_cat3: "Manajerial & Tim",
+      hr_kicker: "UNTUK REKRUTER & HRD",
+      hr_heading: "Mengapa Bekerja Bersama Saya",
+      hr_intro:
+        "Gambaran singkat mengenai etos kerja, daya adaptasi, dan kesiapan saya berkontribusi langsung di tim engineering maupun infrastruktur IT.",
+      val1_title: "Systems Thinker",
+      val1_desc: "Menghubungkan kode, basis data, dan lapisan jaringan.",
+      val2_title: "Kepemimpinan Teruji",
+      val2_desc: "Memimpin 15+ panitia pemilu & mengaudit 10+ proker.",
+      val3_title: "Fokus & Disiplin",
+      val3_desc: "Menjaga IPK 3.64 di tengah kesibukan organisasi.",
+      val4_title: "Komunikasi Jelas",
+      val4_desc: "Pelaporan evaluasi terstruktur & koordinasi lintas tim.",
+      faq1_q: "Posisi apa yang saya tuju saat ini dan kapan saya siap bergabung?",
+      faq1_a:
+        "Saya terbuka untuk posisi magang (internship) maupun entry-level di bidang Backend Developer, Web Developer, atau IT/Network Support di Jakarta atau hybrid—siap berkontribusi langsung sembari menyelesaikan studi tingkat akhir.",
+      faq2_q: "Bagaimana latar belakang Electrical Avionics memperkuat kemampuan IT & Backend saya?",
+      faq2_a:
+        "Latar belakang Electrical Avionics di SMKN 29 Jakarta melatih saya membaca skematik kompleks, mengikuti standar prosedur dengan teliti, serta melacak gangguan sistem langkah demi langkah—kebiasaan yang sangat membantu saat debugging backend dan troubleshooting jaringan.",
+      faq3_q: "Bagaimana saya menjaga IPK 3.64 sambil memimpin 15+ anggota panitia?",
+      faq3_a:
+        "Dengan pembagian peran yang jelas, pelacakan tenggat waktu, dan manajemen jadwal yang ketat. Sebagai Ketua Pelaksana Pemilu Raya 2026 dan staf Divisi Pengawasan DPM, saya terbiasa memakai checklist terukur sehingga target kuliah dan organisasi sama-sama tuntas.",
+      faq4_q: "Bagaimana pendekatan saya saat mempelajari codebase atau teknologi baru?",
+      faq4_a:
+        "Saya memetakan alur data terlebih dahulu (request, logika controller/service, skema database, serta jalur jaringannya), membaca dokumentasi resmi, lalu membuat purwarupa kecil sebelum mengintegrasikan perubahan dengan Git.",
       contact_kicker: "GET IN TOUCH",
       sec_contact: "Kontak",
       contact_intro: "Terbuka untuk diskusi teknis, kolaborasi proyek web/jaringan, dan peluang magang.",
@@ -125,6 +160,17 @@
       stat_team: "Committee Members Led",
       stat_prog: "Work Programs Audited",
       stat_event: "Participants Supported",
+      ribbon_label: "CORE STACK",
+      pillars_kicker: "WHAT I BRING",
+      pil1_title: "Backend & API Architecture",
+      pil1_desc:
+        "Designing clean MVC server logic in Laravel and asynchronous JSON REST endpoints in Node.js with input validation and auth middleware.",
+      pil2_title: "Database & Data Integrity",
+      pil2_desc:
+        "Structuring normalized MySQL relational schemas, foreign-key constraints, and efficient SQL queries for reliable data reporting.",
+      pil3_title: "Network & Systems Thinking",
+      pil3_desc:
+        "Configuring IPv4 subnetting, LAN/WAN routing, DNS & DHCP services, and isolating connectivity issues across network layers.",
       edu_kicker: "EDUCATION",
       edu_degree: "B.Sc. in Informatics Engineering",
       edu_period: "Sep 2023 – Sep 2027",
@@ -178,6 +224,30 @@
       skill_cat1: "Backend & Web",
       skill_cat2: "Computer Networking",
       skill_cat3: "Leadership & Team",
+      hr_kicker: "FOR RECRUITERS & HR",
+      hr_heading: "Why Work With Me",
+      hr_intro:
+        "A snapshot of my work ethic, adaptability, and readiness to contribute immediately to engineering and IT infrastructure teams.",
+      val1_title: "Systems Thinker",
+      val1_desc: "Connects code, database, and network layers.",
+      val2_title: "Proven Leadership",
+      val2_desc: "Led 15+ election staff & audited 10+ programs.",
+      val3_title: "Disciplined Focus",
+      val3_desc: "Sustained 3.64 GPA alongside active org roles.",
+      val4_title: "Clear Communicator",
+      val4_desc: "Structured evaluation & cross-team alignment.",
+      faq1_q: "What roles am I currently targeting and when am I available?",
+      faq1_a:
+        "I am open to Backend Developer, Web Developer, or IT/Network Support internships and entry-level roles in Jakarta or hybrid setups—ready to contribute immediately while completing my final academic year.",
+      faq2_q: "How does my Electrical Avionics background strengthen my IT & Backend work?",
+      faq2_a:
+        "Studying Electrical Avionics at SMKN 29 Jakarta trained me to read complex schematics, follow strict safety checklists, and isolate hardware faults step by step—habits that translate directly into clean backend debugging and network troubleshooting.",
+      faq3_q: "How did I balance a 3.64 GPA with leading 15+ committee members?",
+      faq3_a:
+        "Through clear delegation, milestone tracking, and strict time-blocking. As Chairperson of the 2026 Faculty General Election Committee and Supervision staff at DPM, I relied on structured checklists and transparent communication so both academic and organizational targets stayed on schedule.",
+      faq4_q: "How do I approach learning a new codebase or technology stack?",
+      faq4_a:
+        "I start by mapping the data flow (request, controller/service logic, database schema, and network path), reading official documentation, and building small isolated prototypes before integrating changes cleanly with Git.",
       contact_kicker: "GET IN TOUCH",
       sec_contact: "Contact",
       contact_intro: "Open to technical discussions, web/networking project collaborations, and internship opportunities.",
@@ -295,6 +365,17 @@
       const details = card ? card.querySelector(".case-details") : null;
       if (details) details.hidden = !nextState;
       updateCaseButtonsLanguage();
+    });
+  });
+
+  // 2b. Recruiter FAQ Accordion
+  document.querySelectorAll(".faq-trigger").forEach((trigger) => {
+    trigger.addEventListener("click", () => {
+      const expanded = trigger.getAttribute("aria-expanded") === "true";
+      const next = !expanded;
+      trigger.setAttribute("aria-expanded", String(next));
+      const body = trigger.nextElementSibling;
+      if (body) body.hidden = !next;
     });
   });
 
