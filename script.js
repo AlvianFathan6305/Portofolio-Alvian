@@ -3,6 +3,7 @@
 
   const translations = {
     id: {
+      skip_content: "Lewati ke konten utama",
       nav_home: "Home",
       nav_about: "About",
       nav_org: "Organisasi",
@@ -134,6 +135,7 @@
       ph_msg: "Tuliskan detail keperluan atau pesan Anda..."
     },
     en: {
+      skip_content: "Skip to main content",
       nav_home: "Home",
       nav_about: "About",
       nav_org: "Leadership",
@@ -344,6 +346,37 @@
   const htmlEl = document.documentElement;
   let currentLang = localStorage.getItem("alvian_lang_v2") || "en";
   let activeSkill = "Laravel";
+
+  // 0. Dark / Light Theme Toggle
+  const themeToggle = document.getElementById("themeToggle");
+  const iconSun = document.getElementById("iconSun");
+  const iconMoon = document.getElementById("iconMoon");
+  const savedTheme = localStorage.getItem("alvian_theme_v1");
+  const prefersLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches;
+  let currentTheme = savedTheme || (prefersLight ? "light" : "dark");
+
+  function applyTheme(theme) {
+    currentTheme = theme;
+    htmlEl.setAttribute("data-theme", theme);
+    localStorage.setItem("alvian_theme_v1", theme);
+    if (iconSun && iconMoon) {
+      iconSun.style.display = theme === "light" ? "none" : "block";
+      iconMoon.style.display = theme === "light" ? "block" : "none";
+    }
+    if (themeToggle) {
+      themeToggle.setAttribute(
+        "aria-label",
+        theme === "light" ? "Switch to Dark Theme" : "Switch to Light Theme"
+      );
+    }
+  }
+  applyTheme(currentTheme);
+
+  if (themeToggle) {
+    themeToggle.addEventListener("click", () => {
+      applyTheme(currentTheme === "dark" ? "light" : "dark");
+    });
+  }
 
   // 1. Case Study Architecture Drawers
   function updateCaseButtonsLanguage() {
@@ -611,19 +644,37 @@
         return;
       }
 
-      githubGrid.innerHTML = repos
-        .map(
-          (repo) => `
-          <a href="${repo.html_url}" target="_blank" rel="noopener noreferrer" class="repo-row">
-            <div class="min-w-0">
-              <div class="repo-title">${repo.name}</div>
-              ${repo.description ? `<div class="repo-desc">${repo.description}</div>` : ""}
-            </div>
-            <span class="repo-lang">${repo.language || "Repository"} ↗</span>
-          </a>
-        `
-        )
-        .join("");
+      githubGrid.innerHTML = "";
+      repos.forEach((repo) => {
+        const row = document.createElement("a");
+        row.href = repo.html_url;
+        row.target = "_blank";
+        row.rel = "noopener noreferrer";
+        row.className = "repo-row";
+
+        const infoWrap = document.createElement("div");
+        infoWrap.className = "min-w-0";
+
+        const titleEl = document.createElement("div");
+        titleEl.className = "repo-title";
+        titleEl.textContent = repo.name || "Repository";
+        infoWrap.appendChild(titleEl);
+
+        if (repo.description) {
+          const descEl = document.createElement("div");
+          descEl.className = "repo-desc";
+          descEl.textContent = repo.description;
+          infoWrap.appendChild(descEl);
+        }
+
+        const langEl = document.createElement("span");
+        langEl.className = "repo-lang";
+        langEl.textContent = `${repo.language || "Repository"} ↗`;
+
+        row.appendChild(infoWrap);
+        row.appendChild(langEl);
+        githubGrid.appendChild(row);
+      });
     } catch {
       githubGrid.innerHTML = `
         <a href="https://github.com/AlvianFathan6305" target="_blank" rel="noopener noreferrer" class="repo-row">
